@@ -427,6 +427,19 @@ body:not(.enhanced) .test-return {
 .brief .sub-link {
   font-size: 1rem;
 }
+.chapter .sub-link > span[aria-hidden] {
+  color: var(--orange);
+}
+.demo-links {
+  display: flex;
+  gap: 0 26px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.demo-links .sub-link {
+  min-height: 44px;
+  margin: 0;
+}
 .chapter .scope {
   padding-left: 20px;
   margin-top: 24px;

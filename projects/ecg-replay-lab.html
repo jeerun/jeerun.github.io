@@ -245,20 +245,20 @@
                 Select <strong>Replay fault</strong>, then open <strong>Replay IPC</strong> to follow the
                 messages. Switch to <strong>Clean run</strong> to compare the sample IDs at the same time.
               </p>
-              <a class="sub-link" href="https://ecg-replay-lab.pages.dev/"
-                >Open replay lab
-                <svg
-                  aria-hidden="true"
-                  class="icon icon-out"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
+              <div class="demo-links">
+                <a
+                  class="sub-link"
+                  href="https://ecg-replay-lab.pages.dev/?view=simulation&amp;mode=faults&amp;ms=6720&amp;panel=trace"
                 >
-                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
-              ></a>
+                  Inspect the wrist fault <span aria-hidden="true">↗</span>
+                </a>
+                <a
+                  class="sub-link"
+                  href="https://ecg-replay-lab.pages.dev/organ-lab?view=sensors&amp;replay=watchdog&amp;panel=race&amp;demo=1"
+                >
+                  Debug a false alert <span aria-hidden="true">↗</span>
+                </a>
+              </div>
               <aside class="scope">
                 <p>
                   The C monitor ran in a QNX 8.0 virtual machine. The browser replays recorded software tests

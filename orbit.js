@@ -25,10 +25,11 @@
        <h2 id="orbit-title">Electric Cycle</h2>
      </div>
      <div class="orbit-canopy">
-       <span>Canopy</span>
-       <div class="orbit-mode" role="group" aria-label="Canopy position">
+       <span>View</span>
+       <div class="orbit-mode" role="group" aria-label="Electric Cycle assembly view">
          <button data-mode="closed" aria-pressed="true">Closed</button>
          <button data-mode="open" aria-pressed="false">Open</button>
+         <button data-mode="chassis" aria-pressed="false">Chassis</button>
        </div>
      </div>
      <button class="orbit-close" aria-label="Close 360° view" autofocus>${svg("M5 5l14 14M5 19 19 5")}</button>
@@ -36,6 +37,7 @@
    <div class="orbit-stage">
      <video class="orbit-film" data-view="closed" preload="none" muted loop playsinline aria-hidden="true"></video>
      <video class="orbit-film" data-view="open" preload="none" muted loop playsinline aria-hidden="true"></video>
+     <video class="orbit-film" data-view="chassis" preload="none" muted loop playsinline aria-hidden="true"></video>
      <div class="orbit-message" role="status"></div>
    </div>
    <div class="orbit-tools">
@@ -145,7 +147,7 @@
       if (target !== film) return;
       stop();
       play.disabled = true;
-      message.textContent = "This view couldn’t load. Choose a canopy position to retry.";
+      message.textContent = "This view couldn’t load. Select a view to retry.";
       for (const view of films) view.classList.remove("visible");
     });
   }
@@ -189,11 +191,14 @@
   stage.addEventListener("lostpointercapture", () => {
     startDrag = null;
   });
-  launch.addEventListener("click", () => {
+  function openViewer(view) {
     display(offset);
-    popup.showModal();
+    if (!popup.open) popup.showModal();
     popup.scrollTop = 0;
-    switchView(document.querySelector(".canopy-toggle.is-open") ? "open" : "closed");
+    switchView(view);
+  }
+  launch.addEventListener("click", () => {
+    openViewer(document.querySelector(".canopy-toggle.is-open") ? "open" : "closed");
   });
   popup.querySelector(".orbit-close").addEventListener("click", () => popup.close());
   popup.querySelector(".orbit-more").addEventListener("click", () => popup.close());
@@ -212,9 +217,29 @@
     stop();
     startDrag = null;
     for (const view of films) view.classList.remove("visible");
+    if (onCyclePage && location.hash === "#chassis") history.replaceState(history.state, "", "#inside");
   });
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) stop();
   });
   launch.hidden = false;
+
+  // The original drawing links directly to the bare frame, with the MP4 as a fallback.
+  const chassis = document.getElementById("chassis");
+  if (onCyclePage && chassis) {
+    chassis.href = "#chassis";
+    chassis.setAttribute("aria-haspopup", "dialog");
+    chassis.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      openViewer("chassis");
+    });
+    function openSharedView() {
+      if (location.hash !== "#chassis") return;
+      chassis.focus({ preventScroll: true });
+      openViewer("chassis");
+    }
+    window.addEventListener("hashchange", openSharedView);
+    openSharedView();
+  }
 })();

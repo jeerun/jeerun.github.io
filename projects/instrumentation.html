@@ -36,7 +36,9 @@
     <link rel="icon" type="image/svg+xml" href="../assets/mark.svg" />
     <link rel="stylesheet" href="../style.css" />
     <link rel="stylesheet" href="../project.css" />
+    <link rel="stylesheet" href="../study-tools.css" />
     <script defer src="../script.js"></script>
+    <script defer src="../study-tools.js"></script>
   </head>
   <body id="top" class="study">
     <a class="skip" href="#main">Skip to content</a>
@@ -114,6 +116,9 @@
               observation helped explain why the line-following robot's sensor bracket mattered as much as the
               threshold in its code.
             </p>
+            <a class="sub-link bench-link" href="#threshold"
+              >Test the threshold <span aria-hidden="true">↓</span></a
+            >
           </div>
           <figure class="lead-figure">
             <div class="photo-frame">
@@ -153,11 +158,64 @@
           <aside class="outline">
             <p class="eyebrow">On this page</p>
             <nav aria-label="On this page">
-              <a href="#overview">Overview</a><a href="#gallery">Gallery</a
-              ><a href="#notes">Technical notes</a>
+              <a href="#overview">Overview</a>
+              <a href="#threshold">Sensor threshold</a>
+              <a href="#gallery">Gallery</a>
+              <a href="#notes">Technical notes</a>
             </nav>
           </aside>
           <div class="reading">
+            <section class="chapter" id="threshold">
+              <h2>Can the sensor tell the surfaces apart?</h2>
+              <p>
+                Our two mean readings were <strong>45</strong> and <strong>732</strong>. We rounded their
+                midpoint to <strong>389</strong>. In this example, a reading at or above the threshold counts
+                as high.
+              </p>
+              <figure class="sensor-demo">
+                <div class="bench">
+                  <div class="bench-modes" role="group" aria-label="Threshold presets" hidden>
+                    <button type="button" data-level="20" aria-pressed="false">Too low</button>
+                    <button type="button" data-level="389" aria-pressed="true">Midpoint</button>
+                    <button type="button" data-level="850" aria-pressed="false">Too high</button>
+                  </div>
+                  <div class="meter">
+                    <div class="meter-head">
+                      <label for="cutoff">Threshold</label>
+                      <span><b>389</b> ADC counts</span>
+                    </div>
+                    <div class="meter-chart">
+                      <div class="sensor-mean" data-mean="45">
+                        <span>45 <em>Low</em></span>
+                      </div>
+                      <div class="sensor-mean high" data-mean="732">
+                        <span>732 <em>High</em></span>
+                      </div>
+                    </div>
+                    <input id="cutoff" type="range" min="0" max="1023" value="389" hidden />
+                    <div class="meter-ticks" aria-hidden="true">
+                      <span>0</span><span>512</span><span>1023</span>
+                    </div>
+                  </div>
+                  <div class="meter-result" role="status" aria-atomic="true">
+                    <strong>Means separated</strong>
+                    <span>343 counts to the nearer mean.</span>
+                  </div>
+                </div>
+                <figcaption>
+                  QRD1114 reflectance test. The points show the two bench averages. Individual samples could
+                  vary.
+                </figcaption>
+              </figure>
+              <p>
+                At <strong>10 mm</strong> above the track, both readings exceeded 800. A threshold of 389
+                would have classified both as high. Moving the sensor down to <strong>4 mm</strong> gave us a
+                clear separation. We calibrated the robot separately.
+              </p>
+              <a class="sub-link" href="line-following-robot.html#mount">
+                See why we moved a wheel <span aria-hidden="true">↗</span>
+              </a>
+            </section>
             <section class="chapter" id="gallery">
               <h2>On the bench</h2>
               <div class="gallery count-3">
@@ -334,20 +392,6 @@
                   <p>The threshold of 389 came from the bench setup. We adjusted the robot separately.</p>
                 </div>
               </details>
-              <a class="sub-link" href="line-following-robot.html#mount"
-                >See how we mounted the sensor
-                <svg
-                  aria-hidden="true"
-                  class="icon icon-out"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
-              ></a>
             </section>
           </div>
         </div>

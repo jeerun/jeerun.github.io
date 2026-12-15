@@ -37,6 +37,23 @@
   </head>
   <body id="top" class="home">
     <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+      <symbol
+        id="award-mark"
+        viewBox="0 0 26 26"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="13" cy="10" r="7.6" />
+        <path d="m7.9 15.8-2 7.5 4-1.7 2 2.2L13 18l1.2 5.8 2-2.2 4 1.7-2.1-7.5" />
+        <path
+          d="m13 5.9 1.3 2.6 2.8.4-2.1 2 .6 2.8L13 12.3l-2.6 1.4.6-2.8-2.1-2 2.8-.4z"
+          stroke="none"
+          fill="currentColor"
+        />
+      </symbol>
       <symbol id="try-play" viewBox="0 0 24 24">
         <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.7" />
         <path
@@ -138,6 +155,10 @@
               I study Integrated Engineering at UBC. I’ve helped build a 70&nbsp;g display for runners and a
               fleet of five simulated robots.
             </p>
+            <a class="award-link" href="#education">
+              <svg class="icon" aria-hidden="true"><use href="#award-mark" /></svg>
+              UBC Entrance Award <span>2024</span>
+            </a>
             <div class="hero-actions">
               <a href="#work" class="button primary"
                 ><span><span class="view-word">View </span>projects</span>
@@ -303,8 +324,8 @@
                 <svg class="icon" aria-hidden="true"><use href="#try-play" /></svg>
                 Try the turn
               </a>
-              <a class="sub-link" href="https://loadwiserover.com/"
-                >Open factory map
+              <a class="sub-link" href="https://loadwiserover.com/?tour=1"
+                >Tour the factory
                 <svg
                   aria-hidden="true"
                   class="icon icon-out"
@@ -356,8 +377,10 @@
                 <svg class="icon" aria-hidden="true"><use href="#try-play" /></svg>
                 Test the signal
               </a>
-              <a class="sub-link" href="https://ecg-replay-lab.pages.dev/"
-                >Open replay lab
+              <a
+                class="sub-link"
+                href="https://ecg-replay-lab.pages.dev/?view=simulation&amp;mode=faults&amp;ms=6720&amp;panel=trace"
+                >Inspect the trace
                 <svg
                   aria-hidden="true"
                   class="icon icon-out"
@@ -401,10 +424,10 @@
             <div class="feature-links">
               <a class="test-link" href="#test-coora" hidden>
                 <svg class="icon" aria-hidden="true"><use href="#try-play" /></svg>
-                Explore optics
+                See the build
               </a>
-              <a class="sub-link" href="projects/coora.html#gallery"
-                >See prototypes
+              <a class="sub-link" href="projects/coora.html#optics"
+                >Exploded view
                 <svg
                   aria-hidden="true"
                   class="icon icon-out"
@@ -603,7 +626,7 @@
           <span class="test-status" role="status" aria-atomic="true"></span>
         </section>
         <div id="more" class="archive">
-          <h3>More projects <sup>04</sup></h3>
+          <h3>More projects</h3>
           <ol start="4">
             <li>
               <a href="projects/electric-cycle.html">
@@ -700,6 +723,9 @@
               ></a>
             </li>
           </ol>
+          <a class="extra-project" href="https://jeerun.github.io/flame-in-freefall/">
+            Flame in Freefall <svg class="icon icon-out" aria-hidden="true"><use href="#try-out" /></svg>
+          </a>
         </div>
       </section>
       <section class="experience" id="experience" aria-labelledby="experience-title">
@@ -882,13 +908,17 @@
               My focus is mechatronics, with a particular interest in robotics, precision motion and product
               development. I speak Thai and English.
             </p>
-            <div class="education">
+            <div class="education" id="education">
               <p class="eyebrow">Education</p>
               <h3>University of British Columbia</h3>
-              <p>
-                BASc in Integrated Engineering, Co-op<br />2024 – April 2029 (expected)<br />UBC Entrance
-                Award, 2024
-              </p>
+              <p>BASc in Integrated Engineering, Co-op<br />2024 – April 2029 (expected)</p>
+              <div class="award-record">
+                <svg aria-hidden="true"><use href="#award-mark" /></svg>
+                <div>
+                  <p class="eyebrow">Award · 2024</p>
+                  <h3>UBC Entrance Award</h3>
+                </div>
+              </div>
             </div>
           </div>
         </div>

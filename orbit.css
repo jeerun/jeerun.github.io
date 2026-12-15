@@ -388,6 +388,15 @@ html:has(.turntable[open]) {
   }
 }
 @media (max-width: 361px) {
+  .orbit-canopy {
+    gap: 8px;
+  }
+  .orbit-canopy > span {
+    display: none;
+  }
+  .orbit-mode button {
+    padding: 8px 12px;
+  }
   .orbit-launch {
     font-size: 0.735rem;
     padding: 9px 10px;
@@ -416,6 +425,9 @@ html:has(.turntable[open]) {
   .orbit-canopy {
     order: 0;
     margin-left: auto;
+  }
+  .orbit-mode button {
+    padding-inline: 10px;
   }
   .orbit-canopy > span,
   .orbit-head::after {

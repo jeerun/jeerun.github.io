@@ -414,6 +414,35 @@ p {
   line-height: 1.55;
   letter-spacing: -0.012em;
 }
+.award-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  height: 42px;
+  margin-top: 7px;
+  font-size: clamp(0.855rem, 1.03vw, 1rem);
+  font-weight: 550;
+  color: #e7e7e8;
+  transition: color 0.2s;
+}
+.award-link .icon {
+  width: 1.45em;
+  height: 1.45em;
+  color: var(--orange);
+}
+.award-link span {
+  border-left: 1px solid #ffffff42;
+  font: 500 0.8em/1.12 var(--mono);
+  color: var(--soft);
+  padding-left: 11px;
+  margin-left: 3px;
+}
+.award-link:hover {
+  color: var(--orange);
+}
+.intro .award-link + .hero-actions {
+  margin-top: 16px;
+}
 .hero-actions {
   gap: 26px;
   margin-top: 32px;
@@ -646,6 +675,23 @@ sup {
 .archive li:first-child .thumb {
   object-position: 50% 60%;
 }
+.archive a.extra-project {
+  display: inline-flex;
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 6px 0;
+  border-bottom: 0;
+  color: var(--quiet);
+  gap: 5px;
+  font-size: 0.84rem;
+}
+.archive a.extra-project .icon {
+  width: 15px;
+  height: 15px;
+}
+.archive .extra-project:hover {
+  color: var(--ink);
+}
 
 /* Industry, background and contact */
 .split {
@@ -829,14 +875,30 @@ details[open] > summary::after {
   margin-top: 30px;
   padding-top: 28px;
   border-top: 1px solid var(--rule);
+  scroll-margin-top: 18px;
 }
 .education h3 {
   margin: 10px 0 6px;
   font-size: 1.25rem;
   letter-spacing: -0.015em;
 }
-.education p:last-child {
+.education > p:not(.eyebrow) {
   font-size: 0.98rem;
+}
+.award-record {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 25px;
+}
+.award-record svg {
+  width: 38px;
+  height: 38px;
+  color: var(--orange);
+  flex-shrink: 0;
+}
+.award-record h3 {
+  margin-block: 5px 0;
 }
 .tools {
   margin-top: clamp(60px, 7vw, 110px);

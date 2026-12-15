@@ -36,7 +36,9 @@
     <link rel="icon" type="image/svg+xml" href="../assets/mark.svg" />
     <link rel="stylesheet" href="../style.css" />
     <link rel="stylesheet" href="../project.css" />
+    <link rel="stylesheet" href="../study-tools.css" />
     <script defer src="../script.js"></script>
+    <script defer src="../study-tools.js"></script>
   </head>
   <body id="top" class="study">
     <a class="skip" href="#main">Skip to content</a>
@@ -113,6 +115,9 @@
               technical poster for UBC Design &amp; Innovation Day. Our six-person team built a prototype that
               puts pace, distance, time and route cues near the edge of the runner's view.
             </p>
+            <a class="sub-link bench-link" href="#optics"
+              >Explore the optics <span aria-hidden="true">↓</span></a
+            >
           </div>
           <figure class="lead-figure">
             <div class="photo-frame">
@@ -166,11 +171,68 @@
           <aside class="outline">
             <p class="eyebrow">On this page</p>
             <nav aria-label="On this page">
-              <a href="#overview">Overview</a><a href="#balance">Fit and optics</a
-              ><a href="#gallery">Gallery</a><a href="#notes">Technical notes</a>
+              <a href="#overview">Overview</a>
+              <a href="#optics">Inside the display</a>
+              <a href="#balance">Fit and focus</a>
+              <a href="#gallery">Gallery</a>
+              <a href="#notes">Technical notes</a>
             </nav>
           </aside>
           <div class="reading">
+            <section class="chapter" id="optics">
+              <h2>Inside the display</h2>
+              <figure class="optic-demo">
+                <div class="bench">
+                  <div class="bench-modes" role="group" aria-label="Display view" hidden>
+                    <button type="button" data-frame="0" aria-pressed="false">Assembled</button>
+                    <button type="button" data-frame="54" aria-pressed="true">Exploded</button>
+                    <button type="button" data-frame="120" aria-pressed="false">Light path</button>
+                  </div>
+                  <div class="optic-stage">
+                    <img
+                      width="1280"
+                      height="800"
+                      loading="lazy"
+                      src="../assets/work/coora-optics-exploded.webp"
+                      alt="Exploded view of the display board, two lenses and an angled reflector next to the clip-on housing."
+                    />
+                    <video preload="none" muted playsinline aria-hidden="true" hidden></video>
+                    <div class="optic-labels" aria-hidden="true">
+                      <svg viewBox="0 0 800 500" fill="none" stroke="currentColor">
+                        <path d="M172 377h20l16-51M395 170h49m-25 0-74 75m74-75 47 113M596 259v65" />
+                        <g fill="currentColor">
+                          <circle cx="208" cy="326" r="3" />
+                          <circle cx="345" cy="245" r="3" />
+                          <circle cx="466" cy="283" r="3" />
+                          <circle cx="596" cy="324" r="3" />
+                        </g>
+                      </svg>
+                      <span>OLED</span><span>Lenses</span><span>Reflector</span>
+                    </div>
+                  </div>
+                  <div class="optic-timeline" hidden>
+                    <button type="button" aria-label="Play sequence" class="optic-play">
+                      <svg viewBox="0 0 24 24" class="icon" fill="currentColor" aria-hidden="true">
+                        <path d="M6 3 21 12 6 21Z" />
+                        <path d="M5 4h5v16H5zm9 0h5v16h-5z" />
+                      </svg>
+                    </button>
+                    <input aria-label="Assembly and light path" type="range" min="0" max="120" value="54" />
+                  </div>
+                  <div class="optic-caption" role="status" aria-atomic="true">
+                    The two lenses sit between a 64 × 32 OLED and a sheet of reflective acrylic.
+                  </div>
+                </div>
+                <figcaption>
+                  3D reconstruction with illustrative lens spacing.
+                  <a href="#gallery">See the team's CAD and bench photos</a>.
+                  <noscript>
+                    <a href="../assets/work/coora-optics-assembled.webp">Assembled view</a> ·
+                    <a href="../assets/work/coora-optics-path.webp">Light path</a>
+                  </noscript>
+                </figcaption>
+              </figure>
+            </section>
             <section class="chapter" id="balance">
               <h2>Five grams under the limit, still shifting during a run</h2>
               <p>

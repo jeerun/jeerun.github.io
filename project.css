@@ -180,11 +180,6 @@
   width: min(100%, 580px);
   justify-self: center;
 }
-.case-drawings .lead-figure {
-  max-width: 560px;
-  justify-self: center;
-  width: 100%;
-}
 .case-cycle .lead-figure figcaption {
   display: flex;
   justify-content: space-between;

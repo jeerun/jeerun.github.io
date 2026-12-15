@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 264" fill="none" stroke-linejoin="round" stroke="#d0dad4" stroke-width="1.2">
+  <defs>
+    <linearGradient id="aluminium" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9ca9a7"/><stop offset=".15" stop-color="#556261"/><stop offset=".5" stop-color="#29353a"/><stop offset="1" stop-color="#161c20"/>
+    </linearGradient>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1c2a31"/><stop offset=".52" stop-color="#344144"/><stop offset=".53" stop-color="#263336"/><stop offset=".78" stop-color="#253336"/><stop offset=".79" stop-color="#19232b"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#ebffc8" stop-opacity="0"/><stop offset="1" stop-color="#ebffc8" stop-opacity=".52"/>
+    </linearGradient>
+    <g id="door" stroke-width="1">
+      <rect width="24" height="42" rx="2" fill="#232f31"/>
+      <rect x="3" y="4" width="7" height="19" rx="2" fill="url(#tint)" stroke="#9aaa9b"/>
+      <rect x="14" y="4" width="7" height="19" rx="2" fill="url(#tint)" stroke="#9aaa9b"/>
+      <path d="M12 0v42m-9-3h18" stroke="#92a19d"/>
+    </g>
+    <g id="seats">
+      <rect x="0" y="0" width="60" height="20" rx="3.5" stroke="#b1c2b8" fill="url(#tint)"/>
+      <path d="M20 0v20M40 0v20" stroke="#b1c2b8"/>
+      <path d="M4 3h12m8 0h12m8 0h12" stroke="#d5e796" stroke-width="1"/>
+    </g>
+    <g id="bogie" fill="#1d2226" stroke="#8b9f9a">
+      <circle cx="7" cy="7" r="6.5"/><circle cx="33" cy="7" r="6.5"/>
+      <rect x="2" y="2" width="37" height="6" rx="2" fill="#3c4646"/>
+      <circle cx="7" cy="7" r="2.5"/><circle cx="33" cy="7" r="2.5"/>
+    </g>
+    <g id="car">
+      <use href="#bogie" x="16" y="167"/><use href="#bogie" x="237" y="167"/>
+      <path fill="#1a2122" stroke="#869893" d="M68 166h80v11H72zm87 0h70v10h-70Z"/>
+      <path d="M26 115v-6h51v6m13 0v-3h36v3m74 0v-6h57v6" stroke="#b6c4c1" fill="#334244"/>
+      <path d="M258 117h52v47h-52z" stroke="#959d96" fill="#171f20"/>
+      <path d="M291 119v44m4-44v44m4-44v44" stroke-width="1"/>
+      <rect y="115" width="289" height="54" rx="4" fill="url(#aluminium)"/>
+      <path d="M0 125h289v22H0z" fill="#11171c" stroke="none"/>
+      <path d="M0 152h289m-289 5h289" stroke="#b4ce38" stroke-width="2"/>
+      <path d="M0 165h289m-289-45h289" stroke="#94a5a1"/>
+      <use href="#door" x="15" y="123"/><use href="#door" x="131" y="123"/><use href="#door" x="250" y="123"/>
+      <use href="#seats" x="55" y="126"/><use href="#seats" x="173" y="126"/>
+      <path d="M79 174h57m31 0h48M32 112h39m136 0h43" stroke-dasharray="2 2" stroke-width="2"/>
+    </g>
+  </defs>
+  <use href="#car" x="109"/><use href="#car" x="410"/><use href="#car" x="711"/><use href="#car" x="1012"/>
+  <path d="M121 115H91q-12 0-20 8L49 146q-5 7-2 16l4 6q2 2 12 2h58" fill="url(#aluminium)"/>
+  <path d="M55 142q15-22 28-23h9l-21 22q-3 3-16 1Z" fill="#10191e"/>
+  <path d="M75 143 95 123h18v21H75Z" fill="url(#tint)"/>
+  <path d="M118 121v44m-14-41v20" stroke="#84989b"/>
+  <path d="M48 149c9 0 14 1 19 2l54 1m-76-1c15 0 20 6 35 6h42" stroke="#b4cc34" stroke-width="2.7"/>
+  <path d="M46 154 0 151v25l57-19" stroke="none" fill="url(#beam)"/>
+  <path d="M48 155h12" stroke="#f0fcd1" stroke-width="3.8"/>
+  <path d="M54 166h31l30-2m-44-2h41" stroke="#83938c"/>
+  <path d="M65 170v4l15 3h37v-6m-14-63 13-7 14 7m-23-7h17m-27 12h40" fill="#252f32"/>
+</svg>

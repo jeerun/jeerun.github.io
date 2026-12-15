@@ -308,3 +308,56 @@ if (photos.length && typeof HTMLDialogElement !== "undefined" && HTMLDialogEleme
   });
   viewer.addEventListener("close", () => image.removeAttribute("src"));
 }
+
+// Each company illustration has one short entrance and a manual replay.
+const scenes = document.querySelectorAll(".company-scene");
+if (scenes.length && Element.prototype.animate) {
+  const preferStill = matchMedia("(prefers-reduced-motion: reduce)");
+  for (const scene of scenes) {
+    const vehicle = scene.querySelector(".vehicle");
+    const replay = scene.querySelector(".replay-scene");
+    const plane = scene.classList.contains("air");
+    const path = plane
+      ? [
+          { transform: "translate(-89%, 40%) rotate(9deg)" },
+          { transform: "translate(-49%, 29%) rotate(4deg)", offset: 0.43 },
+          { transform: "translate(0,0) rotate(0deg)" },
+        ]
+      : [{ transform: "translateX(47%)" }, { transform: "translateX(0)" }];
+    let motion;
+    function play() {
+      motion?.cancel();
+      motion = vehicle.animate(path, {
+        duration: plane ? 2400 : 2900,
+        easing: plane ? "cubic-bezier(.22,.45,.42,1)" : "cubic-bezier(.2,.56,.25,1)",
+      });
+      replay
+        .querySelector("svg")
+        .animate([{ transform: "rotate(-360deg)" }, { transform: "rotate(0)" }], {
+          duration: 450,
+          easing: "ease-out",
+        });
+    }
+    replay.hidden = false;
+    replay.addEventListener("click", play);
+    if ("IntersectionObserver" in window && !preferStill.matches) {
+      const observer = new IntersectionObserver(
+        ([entry]) => {
+          if (!entry.isIntersecting) return;
+          observer.disconnect();
+          vehicle
+            .decode()
+            .then(() => {
+              if (!motion && !preferStill.matches && scene.getBoundingClientRect().bottom > 0) play();
+            })
+            .catch(() => {
+              replay.hidden = true;
+            });
+        },
+        { threshold: 0.35 },
+      );
+      observer.observe(scene);
+    }
+    preferStill.addEventListener("change", () => motion?.cancel());
+  }
+}

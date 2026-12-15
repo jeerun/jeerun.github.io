@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 264" fill="none" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#141922"/><stop offset="1" stop-color="#1e2627"/>
+    </linearGradient>
+    <radialGradient id="haze" cx="60%" cy="52%" r="64%">
+      <stop stop-color="#b8cf37" stop-opacity=".21"/><stop offset="1" stop-color="#21281c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="squares" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 32V0h32" stroke="#dcffbe" opacity=".12"/>
+    </pattern>
+    <pattern id="windows" width="11" height="12" patternUnits="userSpaceOnUse">
+      <path d="M2 2h6v5H2z" fill="#d6eaa1" fill-opacity=".26"/>
+    </pattern>
+    <pattern id="sleepers" width="22" height="6" patternUnits="userSpaceOnUse">
+      <path d="M3 0v6h15V0" fill="#768780"/>
+    </pattern>
+    <g id="pier" stroke="#889a93" fill="#1a2327">
+      <path d="M-40 210h80l-9 13-15 5v40h-32v-40l-15-5z"/>
+      <path d="M-30 217h60m-48 8h36m-10 4v40m-4-40v40m-4-40v40m-4-40v40m-4-40v40" stroke-opacity=".4"/>
+    </g>
+    <g id="mast" stroke="#7e8b80" stroke-width=".95">
+      <path d="M0 214V70h4v144m0-125 13-13H1m4 1h17m-7 0v14m5-14v13m-8-8 9 7"/>
+    </g>
+  </defs>
+  <path fill="url(#night)" d="M0 0h640v264H0z"/>
+  <path fill="url(#haze)" d="M0 0h640v264H0z"/>
+  <path fill="url(#squares)" d="M0 0h640v264H0z"/>
+  <g stroke="#b3ca84" stroke-width=".95" opacity=".5">
+    <path d="M89 122 269 72l48-23 30-3 42 12 68-12 41 30 85 5 63-20" stroke-dasharray="3 6"/>
+    <path d="M347 0v184m42-140v96m68-120v115m41-80v100M303 46h192" stroke-opacity=".3"/>
+    <circle cx="347" cy="46" r="4"/><circle cx="457" cy="46" r="4"/>
+  </g>
+  <g stroke="#8a9c8d" fill="#151d22" stroke-width=".9">
+    <path d="M-6 153h32v-34h12v-12h25v15h34V95h19v27h22V83h23v11h8v20h12V73h29v18h8V64h30v65h19V84h18v22h17V76h17v29h29V85h23v12h33V80h21v41h11V72h31v41h34V76h23v-8h36v26h40v33h64v120H-9Z" opacity=".57"/>
+    <path d="M-8 162h53v-27h28v-17h29v92h28V94l35-18v104h30v-60h37v-19h30V60h39v118h12V89h45v130h33V69h34v98h5v-55h29v85h27v-73h37V43h43v126h30V87l29-20v32h22v147H-8Z"/>
+    <path d="M262 60h39l-9-7h-21zm18-7V30m0 11h5m-20 24h32m94 4h34v-7h-34zm5-7V45m23 17V34m104 9h43v-6h-43zm8-6v-6h28v6m-12-6V16m-9 15V22m17 9v-4"/>
+    <path d="M140 92h20v52h-20zm125-22h31v72h-31zm54 24h32v45h-32zm77-22h25v80h-25zm134-22h29v89h-29zm70 50h21v67h-21z" fill="url(#windows)" stroke="none"/>
+    <path d="M0 251h640M0 257h640M0 243l76-16h16l17 5 52-13 92 16 86-15 79 16 91-19 28 17 54-8 49 9v29H0Z" fill="#101518" stroke-opacity=".4"/>
+    <use href="#mast" x="25"/><use href="#mast" x="244"/><use href="#mast" x="463"/>
+    <path d="M-5 94q29-1 47-5 108 17 219 0 117 17 219 0 80 12 171 5M-5 98h650M25 73h620" fill="none" opacity=".85"/>
+    <path d="M0 108h640m-526-13v13m69-11v11m148-14v14m68-14v14m145-13v13m68-13v13" fill="none" opacity=".4"/>
+    <use href="#pier" x="119"/><use href="#pier" x="342"/><use href="#pier" x="563"/>
+    <path d="M-3 184h646v27H-3z"/>
+    <path d="M0 187h640v6H0" fill="url(#sleepers)" stroke="none"/>
+    <path d="M0 181h640M0 194h640M0 206h640M0 213h640"/>
+    <path stroke="#b2ca4e" d="M0 198h640"/>
+    <path d="M0 203h640" stroke-dasharray="1 18" stroke-width="2"/>
+  </g>
+</svg>

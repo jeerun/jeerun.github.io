@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ECG Replay Lab | Jeerun Wechapinan</title>
+    <meta
+      name="description"
+      content="Seven synthetic signals share a timeline. A timing check catches an oxygen reading linked to the wrong beat."
+    />
+    <meta name="author" content="Jeerun Wechapinan" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <link rel="canonical" href="https://jeerun.github.io/projects/ecg-replay-lab.html" />
+    <meta property="og:site_name" content="Jeerun Wechapinan" />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="ECG Replay Lab | Jeerun Wechapinan" />
+    <meta
+      property="og:description"
+      content="Seven synthetic signals share a timeline. A timing check catches an oxygen reading linked to the wrong beat."
+    />
+    <meta property="og:url" content="https://jeerun.github.io/projects/ecg-replay-lab.html" />
+    <meta property="og:image" content="https://jeerun.github.io/assets/work/share-ecg-replay-lab.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="ECG Replay Lab in Jeerun Wechapinan’s engineering portfolio. Three-dimensional reference heart and lungs beside seven synchronized synthetic waveforms."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image:alt"
+      content="ECG Replay Lab in Jeerun Wechapinan’s engineering portfolio. Three-dimensional reference heart and lungs beside seven synchronized synthetic waveforms."
+    />
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../project.css" />
+    <script defer src="../script.js"></script>
+  </head>
+  <body id="top" class="study">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" aria-label="Jeerun Wechapinan, home" href="../index.html"
+          ><svg viewBox="0 0 68 34" fill="none" aria-hidden="true" class="monogram">
+            <path
+              fill="currentColor"
+              d="M11.5 3H29l-6.2 18.8C20.6 28.2 16.1 31 9.4 31H0l2.5-7.4h7.6c2.9 0 4.2-1 5.2-3.9l3.1-9.5H9.1L11.5 3Z"
+            />
+            <path
+              fill="currentColor"
+              d="M31.8 3h7.9l-2.6 15.7 10-15.7h6.7l-2.4 15.7L61 3h7L50.9 30.8h-8l2.2-14.4-9.5 14.4h-8L31.8 3Z"
+            />
+            <path fill="#FF702E" d="M57.7 23.6h7.7L63 30.8h-7.7l2.4-7.2Z" /></svg
+        ></a>
+        <nav id="menu" aria-label="Main">
+          <a href="../index.html#top">Home</a>
+          <a href="../index.html#work" aria-current="true">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#about">About</a>
+        </nav>
+        <div class="nav-end">
+          <a class="contact-link" href="../index.html#contact"
+            >Get in touch
+            <svg
+              aria-hidden="true"
+              class="icon icon-out"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+          ></a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation"
+            aria-controls="menu"
+            aria-expanded="false"
+            hidden
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap case case-ecg" id="main">
+      <a class="inline-link back" href="../index.html#work"
+        ><svg
+          aria-hidden="true"
+          class="icon icon-left"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M21 12H3m7 7-7-7 7-7" /></svg
+        >Selected projects</a
+      >
+      <article>
+        <div class="case-head" id="overview">
+          <div class="brief">
+            <p class="eyebrow">Project · QNX 8.0 · Embedded software testing · Signal replay</p>
+            <h1>ECG Replay Lab<span>.</span></h1>
+            <p class="study-intro">
+              I developed sample-alignment checks for a replay tool that puts seven synthetic signals, a 3D
+              reference model and recorded QNX messages on the same timeline. It lets a developer trace a
+              plausible-looking value back to the exact sample that produced it.
+            </p>
+            <div class="study-actions">
+              <a class="button primary" href="https://ecg-replay-lab.pages.dev/"
+                >Open replay lab
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg></a
+              ><a href="https://github.com/jeerun/ECG-Replay-Lab" class="source-link"
+                ><svg
+                  aria-hidden="true"
+                  class="icon icon-gh"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    stroke="none"
+                    fill="currentColor"
+                    d="M12 .95a11.3 11.3 0 0 0-3.57 22c.56.1.77-.25.77-.54v-2.1c-3.14.68-3.81-1.33-3.81-1.33-.52-1.3-1.26-1.65-1.26-1.65-1.03-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.73 2.64 1.23 3.29.94.1-.73.4-1.23.72-1.51-2.5-.28-5.14-1.25-5.14-5.59 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.99 0 0 .95-.3 3.1 1.16a10.9 10.9 0 0 1 5.65 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.56.23 2.71.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.35-2.64 5.31-5.15 5.59.4.35.76 1.04.76 2.1v3.08c0 .3.2.65.78.54A11.3 11.3 0 0 0 12 .95Z"
+                  />
+                </svg>
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </div>
+          </div>
+          <figure class="lead-figure">
+            <div class="photo-frame">
+              <a
+                class="enlarge"
+                href="../assets/work/ecg-simulation.webp"
+                aria-label="Enlarge image. Three-dimensional reference heart and lungs beside seven synchronized synthetic waveforms."
+                data-zoom
+              >
+                <img
+                  src="../assets/work/ecg-simulation.webp"
+                  width="1440"
+                  height="900"
+                  fetchpriority="high"
+                  alt="Three-dimensional reference heart and lungs beside seven synchronized synthetic waveforms."
+                />
+
+                <span class="zoom-mark"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon icon-expand"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                ></span>
+              </a>
+            </div>
+            <figcaption>The model, seven test signals and replay controls share a timeline.</figcaption>
+          </figure>
+        </div>
+        <dl class="findings">
+          <div>
+            <dt>Synthetic signals</dt>
+            <dd>7</dd>
+          </div>
+          <div>
+            <dt>Injected sample mismatch</dt>
+            <dd>840 ms</dd>
+          </div>
+          <div>
+            <dt>Recorded QNX transactions</dt>
+            <dd>4,400</dd>
+          </div>
+        </dl>
+        <div class="case-body">
+          <aside class="outline">
+            <p class="eyebrow">On this page</p>
+            <nav aria-label="On this page">
+              <a href="#overview">Overview</a><a href="#alignment">Signal alignment</a
+              ><a href="#demo">Try the demo</a><a href="#gallery">Gallery</a
+              ><a href="#notes">Technical notes</a>
+            </nav>
+          </aside>
+          <div class="reading">
+            <section class="chapter" id="alignment">
+              <h2>A reading can look right and still belong to the wrong beat</h2>
+              <p>
+                At <strong>6.720 seconds</strong>, the simulated oxygen reading is 98%. All seven packets pass
+                their individual checks. But the oxygen packet points to wrist sample
+                <strong>#490</strong> when the current sample should be <strong>#560</strong>. That puts the
+                two signals 840 ms apart.
+              </p>
+              <p>
+                I used sample IDs to check which readings belong together and made the failure reproducible in
+                the browser and automated tests. A developer can pause at the mismatch, inspect the recorded
+                messages and compare the same instant in a clean run.
+              </p>
+              <p>
+                The project’s saved clean and fault runs contain <strong>4,400 QNX transactions</strong>. On
+                the same test data, checking individual fields let 294 invalid pairs reach the display.
+                Checking the links between samples let <strong>zero</strong> invalid pairs through.
+              </p>
+            </section>
+            <section class="chapter demo" id="demo">
+              <h2>Try the demo</h2>
+              <p>
+                Select <strong>Replay fault</strong>, then open <strong>Replay IPC</strong> to follow the
+                messages. Switch to <strong>Clean run</strong> to compare the sample IDs at the same time.
+              </p>
+              <a class="sub-link" href="https://ecg-replay-lab.pages.dev/"
+                >Open replay lab
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+              <aside class="scope">
+                <p>
+                  The C monitor ran in a QNX 8.0 virtual machine. The browser replays recorded software tests
+                  using synthetic data. The project has no patient input or diagnostic function.
+                </p>
+              </aside>
+            </section>
+            <section class="chapter" id="gallery">
+              <h2>Inspect the mismatch</h2>
+              <div class="gallery count-2">
+                <figure class="gallery-item">
+                  <div class="photo-frame">
+                    <a
+                      class="enlarge"
+                      href="../assets/work/ecg-signal-links.webp"
+                      aria-label="Enlarge image. Wrist sample 490 is paired with a simulated reading that calls for sample 560."
+                      data-zoom
+                    >
+                      <img
+                        src="../assets/work/ecg-signal-links.webp"
+                        width="1440"
+                        height="946"
+                        loading="lazy"
+                        alt="Wrist sample 490 is paired with a simulated reading that calls for sample 560."
+                      />
+
+                      <span class="zoom-mark"
+                        ><svg
+                          aria-hidden="true"
+                          class="icon icon-expand"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                      ></span>
+                    </a>
+                  </div>
+                  <figcaption>The percentage is plausible, but the wrist sample is 840 ms old.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <div class="photo-frame">
+                    <a
+                      class="enlarge"
+                      href="../assets/work/ecg-simulation-ipc.webp"
+                      aria-label="Enlarge image. Recorded QNX message events aligned on a timeline at the failed signal check."
+                      data-zoom
+                    >
+                      <img
+                        src="../assets/work/ecg-simulation-ipc.webp"
+                        width="1440"
+                        height="900"
+                        loading="lazy"
+                        alt="Recorded QNX message events aligned on a timeline at the failed signal check."
+                      />
+
+                      <span class="zoom-mark"
+                        ><svg
+                          aria-hidden="true"
+                          class="icon icon-expand"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                      ></span>
+                    </a>
+                  </div>
+                  <figcaption>The optical exchange at 6.720 s, from send through reply.</figcaption>
+                </figure>
+              </div>
+            </section>
+            <section class="chapter" id="notes">
+              <h2>Technical notes</h2>
+              <details class="technical">
+                <summary>Signal timing and regression results</summary>
+                <div class="evidence">
+                  <h3>Anatomy of a reproducible fault</h3>
+                  <div class="table">
+                    <table aria-label="Model time, What the recording shows">
+                      <thead>
+                        <tr>
+                          <th scope="col">Model time</th>
+                          <th scope="col">What the recording shows</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td data-label="Model time">5.880 s</td>
+                          <td data-label="What the recording shows">
+                            The simulated wrist publisher produces sample <strong>490</strong>.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Model time">6.720 s</td>
+                          <td data-label="What the recording shows">
+                            The wrist publisher has reached <strong>560</strong>. Optical publication
+                            <strong>80</strong> still reports 98% but carries ID <strong>490</strong> in the
+                            injected fault.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Model time">At that display tick</td>
+                          <td data-label="What the recording shows">
+                            All seven packets pass individual validation. Four of five relationships pass. The
+                            monitor withholds the mismatched pair.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Model time">Same tick in the clean profile</td>
+                          <td data-label="What the recording shows">
+                            The optical payload carries ID <strong>560</strong>. Comparing the two traces
+                            isolates the ID change while the percentage stays the same.
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>
+                    The wrist stream publishes every 12 ms. A difference of 70 sample IDs therefore represents
+                    <code>70 × 12 ms = 840 ms</code>. The optical stream publishes every 84 ms. Its ID must
+                    match the wrist sample at the optical publication time, even if newer wrist samples arrive
+                    before the next optical update.
+                  </p>
+                  <h3>Seven synthetic channels on one timeline</h3>
+                  <div class="table">
+                    <table aria-label="Signal or pair, Publication interval, What the software verifies">
+                      <thead>
+                        <tr>
+                          <th scope="col">Signal or pair</th>
+                          <th scope="col">Publication interval</th>
+                          <th scope="col">What the software verifies</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td data-label="Signal or pair">Aortic pressure</td>
+                          <td data-label="Publication interval">4 ms</td>
+                          <td data-label="What the software verifies">
+                            Expected sender, sequence, source row and value
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Signal or pair">Cerebral pressure</td>
+                          <td data-label="Publication interval">4 ms</td>
+                          <td data-label="What the software verifies">
+                            Alignment with the accepted reference phase
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Signal or pair">Left and right lung volume changes</td>
+                          <td data-label="Publication interval">20 ms each</td>
+                          <td data-label="What the software verifies">
+                            Correct source for each side and matching sample identity before combining
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Signal or pair">Wrist pressure</td>
+                          <td data-label="Publication interval">12 ms</td>
+                          <td data-label="What the software verifies">
+                            A deliberately delayed copy of a reference sample, offset by 48 ms
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Signal or pair">Ankle pressure</td>
+                          <td data-label="Publication interval">28 ms</td>
+                          <td data-label="What the software verifies">
+                            A separate delayed copy with a 112 ms offset
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Signal or pair">Optical wrist SpO₂</td>
+                          <td data-label="Publication interval">84 ms</td>
+                          <td data-label="What the software verifies">
+                            Quality flag, percentage and the wrist sample ID belonging to that publication
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>
+                    The delays are part of a software test fixture. The 3D view helps a developer locate a
+                    signal. It provides no measurement of a real person’s physiology.
+                  </p>
+                  <h3>Native capture and replay</h3>
+                  <ul>
+                    <li>
+                      <strong>QNX side.</strong> The C monitor creates two channels. Separate publisher
+                      processes attach and send messages. The monitor checks sender identity and message
+                      length, validates the data and replies. The recording preserves the events needed to
+                      inspect the exchange.
+                    </li>
+                    <li>
+                      <strong>Per profile.</strong> The monitor receives 2,100 bundles and 100 optical
+                      messages over 8.4 seconds. The clean and fault profiles together contain
+                      <code>2 × (2,100 + 100) = 4,400</code> transactions.
+                    </li>
+                    <li>
+                      <strong>Host side.</strong> The browser can seek in 4 ms steps, highlight the relevant
+                      waveform and show the recorded IPC exchange. The command-line checker can export a JSON
+                      summary, JUnit report, per-tick CSV or trace for inspection. That makes the same case
+                      useful in a demo and in continuous integration.
+                    </li>
+                    <li>
+                      <strong>Counting unit.</strong> Five relationships evaluated over 2,100 ticks yield
+                      <strong>10,500 link checks</strong> in the fault run. The record reports 777 rejected
+                      pairs and 61 checks waiting for history. A rejected pair and an invalid pair released to
+                      a display have different meanings.
+                    </li>
+                  </ul>
+                  <div class="table">
+                    <table aria-label="Replay policy on the recorded input, Invalid pairs released">
+                      <thead>
+                        <tr>
+                          <th scope="col">Replay policy on the recorded input</th>
+                          <th scope="col" class="value">Invalid pairs released</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td data-label="Replay policy on the recorded input">
+                            Compare rounded numbers and presence
+                          </td>
+                          <td class="value" data-label="Invalid pairs released">591</td>
+                        </tr>
+                        <tr>
+                          <td data-label="Replay policy on the recorded input">
+                            Validate each packet’s fields independently
+                          </td>
+                          <td class="value" data-label="Invalid pairs released">294</td>
+                        </tr>
+                        <tr>
+                          <td data-label="Replay policy on the recorded input">
+                            Validate the relationship between samples
+                          </td>
+                          <td class="value" data-label="Invalid pairs released">0</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>
+                    <strong>Second case · A late watchdog notification.</strong> A pulse for request 41
+                    arrives while the handler is opening request 42. A simple “request pending” flag can
+                    incorrectly associate that pulse with the new request. In 22 controlled event orders,
+                    checking both the pending flag and the active request ID eliminated nine stale alerts and
+                    preserved all nine required alerts. These are controlled schedules, so they give a
+                    reproducible comparison without estimating how often the problem occurs in deployment.
+                  </p>
+                  <p>
+                    <strong>Third case · Correct frame, wrong worker.</strong> Two simulated workers both
+                    return frame 300. Only the intended worker can supply the requested channel. The project
+                    demonstrates checking the endpoint and retrying the request. This tests the source of a
+                    reply independently of its sequence number.
+                  </p>
+                </div>
+              </details>
+            </section>
+          </div>
+        </div>
+      </article>
+      <div class="study-end">
+        <a class="inline-link back" href="../index.html#work"
+          ><svg
+            aria-hidden="true"
+            class="icon icon-left"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M21 12H3m7 7-7-7 7-7" /></svg
+          >Selected projects</a
+        >
+        <a class="next" href="coora.html"
+          ><span><small class="eyebrow">Next project</small>Coora</span
+          ><svg
+            aria-hidden="true"
+            class="icon icon-right"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+        ></a>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap footer-bar">
+        <small>© <span data-year>2026</span> Jeerun Wechapinan</small
+        ><a href="#top"
+          >Back to top
+          <svg
+            aria-hidden="true"
+            class="icon icon-up"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 21V4m7 7-7-7-7 7" /></svg
+        ></a>
+      </div>
+    </footer>
+  </body>
+</html>

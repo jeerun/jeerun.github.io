@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LoadWise Rover | Jeerun Wechapinan</title>
+    <meta
+      name="description"
+      content="Five simulated vehicles share a factory floor. We tested what happens when their traffic controller stops responding."
+    />
+    <meta name="author" content="Jeerun Wechapinan" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <link rel="canonical" href="https://jeerun.github.io/projects/loadwise-rover.html" />
+    <meta property="og:site_name" content="Jeerun Wechapinan" />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="LoadWise Rover | Jeerun Wechapinan" />
+    <meta
+      property="og:description"
+      content="Five simulated vehicles share a factory floor. We tested what happens when their traffic controller stops responding."
+    />
+    <meta property="og:url" content="https://jeerun.github.io/projects/loadwise-rover.html" />
+    <meta property="og:image" content="https://jeerun.github.io/assets/work/share-loadwise-rover.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="LoadWise Rover in Jeerun Wechapinan’s engineering portfolio. An Isaac Sim render of a wheeled carrier transporting a raised orange case through the shipping gate."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image:alt"
+      content="LoadWise Rover in Jeerun Wechapinan’s engineering portfolio. An Isaac Sim render of a wheeled carrier transporting a raised orange case through the shipping gate."
+    />
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../project.css" />
+    <script defer src="../script.js"></script>
+  </head>
+  <body id="top" class="study">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" aria-label="Jeerun Wechapinan, home" href="../index.html"
+          ><svg viewBox="0 0 68 34" fill="none" aria-hidden="true" class="monogram">
+            <path
+              fill="currentColor"
+              d="M11.5 3H29l-6.2 18.8C20.6 28.2 16.1 31 9.4 31H0l2.5-7.4h7.6c2.9 0 4.2-1 5.2-3.9l3.1-9.5H9.1L11.5 3Z"
+            />
+            <path
+              fill="currentColor"
+              d="M31.8 3h7.9l-2.6 15.7 10-15.7h6.7l-2.4 15.7L61 3h7L50.9 30.8h-8l2.2-14.4-9.5 14.4h-8L31.8 3Z"
+            />
+            <path fill="#FF702E" d="M57.7 23.6h7.7L63 30.8h-7.7l2.4-7.2Z" /></svg
+        ></a>
+        <nav id="menu" aria-label="Main">
+          <a href="../index.html#top">Home</a>
+          <a href="../index.html#work" aria-current="true">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#about">About</a>
+        </nav>
+        <div class="nav-end">
+          <a class="contact-link" href="../index.html#contact"
+            >Get in touch
+            <svg
+              aria-hidden="true"
+              class="icon icon-out"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+          ></a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation"
+            aria-controls="menu"
+            aria-expanded="false"
+            hidden
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap case case-loadwise" id="main">
+      <a class="inline-link back" href="../index.html#work"
+        ><svg
+          aria-hidden="true"
+          class="icon icon-left"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M21 12H3m7 7-7-7 7-7" /></svg
+        >Selected projects</a
+      >
+      <article>
+        <div class="case-head" id="overview">
+          <div class="brief">
+            <p class="eyebrow">Project · QNX 8.0 · Multi-robot control · Simulation</p>
+            <h1>LoadWise Rover<span>.</span></h1>
+            <p class="study-intro">
+              I helped integrate a QNX controller that coordinates five simulated vehicles across shared
+              aisles, a door, a lift and a conveyor. The interactive map lets you dispatch the fleet and
+              inspect the decisions behind each route.
+            </p>
+            <div class="study-actions">
+              <a class="button primary" href="https://loadwiserover.com/"
+                >Open factory map
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg></a
+              ><a href="https://github.com/jeerun/loadwise-rover" class="source-link"
+                ><svg
+                  aria-hidden="true"
+                  class="icon icon-gh"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    stroke="none"
+                    fill="currentColor"
+                    d="M12 .95a11.3 11.3 0 0 0-3.57 22c.56.1.77-.25.77-.54v-2.1c-3.14.68-3.81-1.33-3.81-1.33-.52-1.3-1.26-1.65-1.26-1.65-1.03-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.73 2.64 1.23 3.29.94.1-.73.4-1.23.72-1.51-2.5-.28-5.14-1.25-5.14-5.59 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.99 0 0 .95-.3 3.1 1.16a10.9 10.9 0 0 1 5.65 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.56.23 2.71.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.35-2.64 5.31-5.15 5.59.4.35.76 1.04.76 2.1v3.08c0 .3.2.65.78.54A11.3 11.3 0 0 0 12 .95Z"
+                  />
+                </svg>
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </div>
+          </div>
+          <figure class="lead-figure">
+            <div class="photo-frame">
+              <a
+                class="enlarge"
+                href="../assets/work/loadwise-carrier.webp"
+                aria-label="Enlarge image. An Isaac Sim render of a wheeled carrier transporting a raised orange case through the shipping gate."
+                data-zoom
+              >
+                <img
+                  src="../assets/work/loadwise-carrier.webp"
+                  width="2688"
+                  height="1512"
+                  fetchpriority="high"
+                  alt="An Isaac Sim render of a wheeled carrier transporting a raised orange case through the shipping gate."
+                  srcset="
+                    ../assets/work/loadwise-carrier-960.webp   960w,
+                    ../assets/work/loadwise-carrier-1680.webp 1680w,
+                    ../assets/work/loadwise-carrier.webp      2688w
+                  "
+                  sizes="(max-width: 900px) 93vw, 54vw"
+                />
+
+                <span class="zoom-mark"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon icon-expand"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                ></span>
+              </a>
+              <div class="annotations" hidden>
+                <button
+                  class="point payload"
+                  aria-controls="payload"
+                  aria-label="Inspect the raised payload"
+                  aria-expanded="false"
+                >
+                  <span></span>
+                </button>
+                <div id="payload" class="callout" hidden>
+                  <strong>30 kg payload</strong>
+                  <p>
+                    With the case raised and off-centre, the controller limited one simulated turn to 0.99
+                    m/s.
+                  </p>
+                  <a href="#payload-test"
+                    >See the comparison
+                    <svg
+                      aria-hidden="true"
+                      class="icon icon-right"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+                  ></a>
+                </div>
+                <button
+                  class="point control"
+                  aria-controls="control"
+                  aria-label="Inspect the motion control"
+                  aria-expanded="false"
+                >
+                  <span></span>
+                </button>
+                <div id="control" class="callout" hidden>
+                  <strong>Independent stop</strong>
+                  <p>
+                    When the traffic manager froze in a virtual-machine test, the simulated fleet stopped
+                    within 686 ms.
+                  </p>
+                  <a href="#traffic-test"
+                    >Read the test
+                    <svg
+                      aria-hidden="true"
+                      class="icon icon-right"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              The carrier at the shipping gate. Isaac Sim rendered the scene from recorded vehicle poses.
+            </figcaption>
+          </figure>
+        </div>
+        <dl class="findings">
+          <div>
+            <dt>Simulated vehicles</dt>
+            <dd>5</dd>
+          </div>
+          <div>
+            <dt>To stop in the freeze test</dt>
+            <dd>686 ms</dd>
+          </div>
+          <div>
+            <dt>Virtual-machine runs passed</dt>
+            <dd>17 / 18</dd>
+          </div>
+        </dl>
+        <div class="case-body">
+          <aside class="outline">
+            <p class="eyebrow">On this page</p>
+            <nav aria-label="On this page">
+              <a href="#overview">Overview</a><a href="#traffic-test">Traffic controller</a
+              ><a href="#payload-test">Load handling</a><a href="#demo">Try the demo</a
+              ><a href="#gallery">Gallery</a><a href="#notes">Technical notes</a>
+            </nav>
+          </aside>
+          <div class="reading">
+            <section class="chapter" id="traffic-test">
+              <h2>What happens when the traffic manager stops responding?</h2>
+              <p>
+                A vehicle can still be following its last command when the process responsible for traffic
+                goes silent. We gave each movement permission an expiry time. The motion simulator checks that
+                deadline independently, so an old command cannot keep a vehicle moving indefinitely.
+              </p>
+              <p>
+                I helped integrate the QNX services with the factory simulation and developed the dispatch and
+                replay views. An operator can preview four deliveries and one inspection, follow a vehicle and
+                trace an approved route back to a recorded QNX decision.
+              </p>
+              <p>
+                In a test where we froze the traffic manager, the simulated fleet came to rest within
+                <strong>686 ms</strong>. In a separate test we terminated the process and watched the
+                restarted service recover its state. Across both batches of virtual-machine tests, the
+                independent checker passed 17 of 18 runs. One gateway restart failed a timing check.
+              </p>
+            </section>
+            <section class="chapter" id="payload-test">
+              <h2>What changes when the load moves?</h2>
+              <p>
+                In two Gazebo runs, a simulated carrier approached the same turn with a raised, off-centre 30
+                kg load. Both runs requested 3.15 m/s. The load-aware controller limited the command to
+                <strong>0.99 m/s</strong> and the carrier docked. In the comparison run, the carrier rolled
+                over.
+              </p>
+            </section>
+            <section class="chapter demo" id="demo">
+              <h2>Try the demo</h2>
+              <p>
+                Choose <strong>Try all 5 robots</strong> to preview the assignments. Follow one forklift
+                through a shared aisle, then open the recorded traffic-fault replay. QNX made the recorded
+                decisions in a virtual machine. The browser simulates the motion you see.
+              </p>
+              <a class="sub-link" href="https://loadwiserover.com/"
+                >Open factory map
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </section>
+            <section class="chapter" id="gallery">
+              <h2>Dispatch and replay</h2>
+              <div class="gallery count-2">
+                <figure class="gallery-item">
+                  <div class="photo-frame">
+                    <a
+                      class="enlarge"
+                      href="../assets/work/loadwise-map.webp"
+                      aria-label="Enlarge image. A simulation of the factory with a five-job dispatch list and a view of the shared aisles."
+                      data-zoom
+                    >
+                      <img
+                        src="../assets/work/loadwise-map.webp"
+                        width="1920"
+                        height="1080"
+                        loading="lazy"
+                        alt="A simulation of the factory with a five-job dispatch list and a view of the shared aisles."
+                      />
+
+                      <span class="zoom-mark"
+                        ><svg
+                          aria-hidden="true"
+                          class="icon icon-expand"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                      ></span>
+                    </a>
+                  </div>
+                  <figcaption>
+                    Two forklift deliveries, two carrier deliveries and one inspection share a single map.
+                  </figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <div class="photo-frame">
+                    <a
+                      class="enlarge"
+                      href="../assets/work/loadwise-matched-turn.webp"
+                      aria-label="Enlarge image. Two simulated runs with the same raised load. At the selected instant one rover stays upright and the other tips."
+                      data-zoom
+                    >
+                      <img
+                        src="../assets/work/loadwise-matched-turn.webp"
+                        width="1920"
+                        height="1080"
+                        loading="lazy"
+                        alt="Two simulated runs with the same raised load. At the selected instant one rover stays upright and the other tips."
+                      />
+
+                      <span class="zoom-mark"
+                        ><svg
+                          aria-hidden="true"
+                          class="icon icon-expand"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                      ></span>
+                    </a>
+                  </div>
+                  <figcaption>
+                    Recorded turn with the same 30 kg case. The approved speeds were 0.99 m/s and 3.15 m/s.
+                  </figcaption>
+                </figure>
+              </div>
+            </section>
+            <section class="chapter" id="notes">
+              <h2>Technical notes</h2>
+              <details class="technical">
+                <summary>Control architecture and simulated trials</summary>
+                <div class="evidence">
+                  <h3>Runtime responsibilities</h3>
+                  <div class="table">
+                    <table aria-label="Layer, Implementation, Evidence it produces">
+                      <thead>
+                        <tr>
+                          <th scope="col">Layer</th>
+                          <th scope="col">Implementation</th>
+                          <th scope="col">Evidence it produces</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td data-label="Layer">Factory map</td>
+                          <td data-label="Implementation">
+                            Transfer Court has 27 nodes, 32 aisle edges and six stations. Two forklifts, two
+                            carriers and one scout share the site.
+                          </td>
+                          <td data-label="Evidence it produces">
+                            Routes, equipment interactions and four delivery jobs plus one visit in the
+                            five-vehicle preview
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Layer">Controller</td>
+                          <td data-label="Implementation">
+                            C++ services in an x86-64 QNX 8.0 guest. A supervisor manages the traffic service,
+                            three equipment services, the UDP gateway and the status resource manager.
+                          </td>
+                          <td data-label="Evidence it produces">
+                            Route decisions, timed movement permissions, equipment state and a restart journal
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Layer">Messaging</td>
+                          <td data-label="Implementation">
+                            Named channels, <code>MsgSend</code>, <code>MsgReceive</code>, replies and bounded
+                            waits. A monotonic timer drives traffic at 50 ms intervals and equipment at 20 ms.
+                          </td>
+                          <td data-label="Evidence it produces">
+                            Time-ordered requests, commands, timeouts and process events
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Layer">Host motion model</td>
+                          <td data-label="Implementation">
+                            A Python kinematic model enforces the lifetime of a command. If permission lapses,
+                            the simulated vehicle slows to a stop.
+                          </td>
+                          <td data-label="Evidence it produces">
+                            Vehicle positions and velocities, command ages and expiry events
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Layer">Independent checks</td>
+                          <td data-label="Implementation">
+                            A host checker reads the recordings and compares commands, limits, routes and
+                            replayed state.
+                          </td>
+                          <td data-label="Evidence it produces">
+                            Run verdicts, discrepancies and counts of completed orders
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Layer">Physical simulation</td>
+                          <td data-label="Implementation">
+                            Separate Gazebo studies investigate payload offset, traction, contact and lifting.
+                            Isaac Sim renders selected recorded poses.
+                          </td>
+                          <td data-label="Evidence it produces">
+                            Measured simulator states, comparison plots and rendered views
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Layer">Operator interface</td>
+                          <td data-label="Implementation">
+                            The browser previews jobs, animates admitted routes, follows loads and opens the
+                            supporting recordings.
+                          </td>
+                          <td data-label="Evidence it produces">
+                            Dispatch summaries, route references, replays and exportable shift records
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>
+                    <strong>Why separate these layers?</strong> A message can arrive after the vehicle has
+                    already started braking. In the recorded CV2 stop, the carrier was slowing at 25.40 s. The
+                    next QNX command reached the host at 25.703 s. Reading only the command log would obscure
+                    the simulator’s independent expiry check.
+                  </p>
+                  <h3>Evidence from the factory study</h3>
+                  <p>
+                    The study recorded two batches of nine runs. The checker passed <strong>8/9</strong> in
+                    the first batch and <strong>9/9</strong> in the second. In the first gateway restart, the
+                    host clock assigned the same timestamp to readiness and the first replies. The project
+                    retained the failed check. The clock resolution reported for that run was 15.625 ms.
+                  </p>
+                  <div class="table">
+                    <table aria-label="Experiment, Recorded observation, Interpretation">
+                      <thead>
+                        <tr>
+                          <th scope="col">Experiment</th>
+                          <th scope="col">Recorded observation</th>
+                          <th scope="col">Interpretation</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td data-label="Experiment">Traffic process suspended</td>
+                          <td data-label="Recorded observation">
+                            The fleet came to rest within <strong>686 ms</strong> in the second batch.
+                          </td>
+                          <td data-label="Interpretation">
+                            A frozen service can leave a connection open. The bounded wait and expiring
+                            permission matter here.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Experiment">Traffic process terminated</td>
+                          <td data-label="Recorded observation">
+                            The fleet stopped within <strong>1.09 s</strong> and resumed by
+                            <strong>1.39 s</strong> after the termination request. The restarted service
+                            recovered <strong>2,539</strong> journal entries.
+                          </td>
+                          <td data-label="Interpretation">
+                            This run exercised restart and state recovery. All four delivery orders finished.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Experiment">Operator stop</td>
+                          <td data-label="Recorded observation">
+                            The second batch recorded <strong>699 ms</strong> to rest.
+                          </td>
+                          <td data-label="Interpretation">
+                            The operator initiated this stop directly. The two process-failure trials tested a
+                            different path.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Experiment">Both batches</td>
+                          <td data-label="Recorded observation">
+                            <strong>88/88 orders completed</strong> and
+                            <strong>402,383 journal lines</strong> replayed with zero mismatches.
+                          </td>
+                          <td data-label="Interpretation">
+                            Order completion, replay agreement and overall test verdict are three different
+                            measures. The overall verdict remains <strong>17/18</strong>.
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>
+                    <strong>Scope.</strong> The times apply to the recorded virtual machine and host
+                    configuration. Physical equipment would require its own timing tests.
+                  </p>
+                  <h3>Three load-handling experiments</h3>
+                  <ol>
+                    <li>
+                      <strong>Offset load in a turn.</strong> The 30 kg case centre was 0.96 m above the floor
+                      and 0.13 m to the right of the centreline. At 2.64 simulated seconds, command 164 in the
+                      paired comparison shows a request of 3.15 m/s in both runs. The load-aware limit was
+                      0.99 m/s. The reduction was <code>(3.15 − 0.99) / 3.15 = 68.6%</code>. The comparison
+                      vehicle rolled, while the governed vehicle reached its dock.
+                    </li>
+                    <li>
+                      <strong>Two independent lifts.</strong> In a Gazebo Sim 8 / DART study, each stationary
+                      forklift started with its forks inserted under a 30 kg carton on a 3 kg pallet. With
+                      both aligned, they lifted simultaneously for 2.20 simulated seconds. After one pallet
+                      was displaced sideways by 720 mm, QNX withheld that lift in all 1,100 decisions. The
+                      other bay still reached 428 mm mean clearance. This test isolates lift alignment from
+                      approach and navigation.
+                    </li>
+                    <li>
+                      <strong>Wheel contact and cargo motion.</strong> With the same 16 kg payload and braking
+                      input, the peak rear-left tyre gap was 2.306 mm with the load raised and 0.031 mm
+                      lowered. Both trucks stayed upright. At 5.56 s the low configuration showed 4.540 mm of
+                      pallet movement relative to the forks. Checking wheel contact alone would miss load
+                      movement.
+                    </li>
+                  </ol>
+                </div>
+              </details>
+            </section>
+          </div>
+        </div>
+      </article>
+      <div class="study-end">
+        <a class="inline-link back" href="../index.html#work"
+          ><svg
+            aria-hidden="true"
+            class="icon icon-left"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M21 12H3m7 7-7-7 7-7" /></svg
+          >Selected projects</a
+        >
+        <a class="next" href="ecg-replay-lab.html"
+          ><span><small class="eyebrow">Next project</small>ECG Replay Lab</span
+          ><svg
+            aria-hidden="true"
+            class="icon icon-right"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+        ></a>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap footer-bar">
+        <small>© <span data-year>2026</span> Jeerun Wechapinan</small
+        ><a href="#top"
+          >Back to top
+          <svg
+            aria-hidden="true"
+            class="icon icon-up"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 21V4m7 7-7-7-7 7" /></svg
+        ></a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Line-following robot | Jeerun Wechapinan</title>
+    <meta
+      name="description"
+      content="How a sensor bracket and front wheel position affected the steering of our line-following robot."
+    />
+    <meta name="author" content="Jeerun Wechapinan" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <link rel="canonical" href="https://jeerun.github.io/projects/line-following-robot.html" />
+    <meta property="og:site_name" content="Jeerun Wechapinan" />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Line-following robot | Jeerun Wechapinan" />
+    <meta
+      property="og:description"
+      content="How a sensor bracket and front wheel position affected the steering of our line-following robot."
+    />
+    <meta property="og:url" content="https://jeerun.github.io/projects/line-following-robot.html" />
+    <meta property="og:image" content="https://jeerun.github.io/assets/work/share-line-following-robot.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Line-following robot in Jeerun Wechapinan’s engineering portfolio. Blue printed robot chassis carrying a breadboard, Arduino and jumper wires."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image:alt"
+      content="Line-following robot in Jeerun Wechapinan’s engineering portfolio. Blue printed robot chassis carrying a breadboard, Arduino and jumper wires."
+    />
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../project.css" />
+    <script defer src="../script.js"></script>
+  </head>
+  <body id="top" class="study">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" aria-label="Jeerun Wechapinan, home" href="../index.html"
+          ><svg viewBox="0 0 68 34" fill="none" aria-hidden="true" class="monogram">
+            <path
+              fill="currentColor"
+              d="M11.5 3H29l-6.2 18.8C20.6 28.2 16.1 31 9.4 31H0l2.5-7.4h7.6c2.9 0 4.2-1 5.2-3.9l3.1-9.5H9.1L11.5 3Z"
+            />
+            <path
+              fill="currentColor"
+              d="M31.8 3h7.9l-2.6 15.7 10-15.7h6.7l-2.4 15.7L61 3h7L50.9 30.8h-8l2.2-14.4-9.5 14.4h-8L31.8 3Z"
+            />
+            <path fill="#FF702E" d="M57.7 23.6h7.7L63 30.8h-7.7l2.4-7.2Z" /></svg
+        ></a>
+        <nav id="menu" aria-label="Main">
+          <a href="../index.html#top">Home</a>
+          <a href="../index.html#work" aria-current="true">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#about">About</a>
+        </nav>
+        <div class="nav-end">
+          <a class="contact-link" href="../index.html#contact"
+            >Get in touch
+            <svg
+              aria-hidden="true"
+              class="icon icon-out"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+          ></a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation"
+            aria-controls="menu"
+            aria-expanded="false"
+            hidden
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap case case-robot" id="main">
+      <a class="inline-link back" href="../index.html#more"
+        ><svg
+          aria-hidden="true"
+          class="icon icon-left"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M21 12H3m7 7-7-7 7-7" /></svg
+        >More projects</a
+      >
+      <article>
+        <div class="case-head" id="overview">
+          <div class="brief">
+            <p class="eyebrow">UBC IGEN 230 · Mobile robotics · Arduino</p>
+            <h1>Line-following robot<span>.</span></h1>
+            <p class="study-intro">
+              Our four-person team built a line-following robot around a printed chassis, infrared sensors and
+              independently driven wheels. We worked on the geometry of the sensor mount as well as the logic
+              that steered the robot.
+            </p>
+          </div>
+          <figure class="lead-figure">
+            <div class="photo-frame">
+              <a
+                class="enlarge"
+                href="../assets/work/robot-wiring.webp"
+                aria-label="Enlarge image. Blue printed robot chassis carrying a breadboard, Arduino and jumper wires."
+                data-zoom
+              >
+                <img
+                  src="../assets/work/robot-wiring.webp"
+                  width="1920"
+                  height="1440"
+                  fetchpriority="high"
+                  alt="Blue printed robot chassis carrying a breadboard, Arduino and jumper wires."
+                />
+
+                <span class="zoom-mark"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon icon-expand"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                ></span>
+              </a>
+            </div>
+            <figcaption>The drive electronics on the printed chassis during integration.</figcaption>
+          </figure>
+        </div>
+        <div class="case-body">
+          <aside class="outline">
+            <p class="eyebrow">On this page</p>
+            <nav aria-label="On this page">
+              <a href="#overview">Overview</a><a href="#mount">Sensor mounting</a
+              ><a href="#gallery">Gallery</a><a href="#notes">Technical notes</a>
+            </nav>
+          </aside>
+          <div class="reading">
+            <section class="chapter" id="mount">
+              <h2>The first adjustment was mechanical</h2>
+              <p>
+                A tilted chassis put the sensors at different heights above the track. We moved the front
+                wheel further into the chassis to level the sensor array and cleared rubbing around the wheel
+                wells. We also printed small sections of the holder to check hole sizes before committing to
+                the full part.
+              </p>
+              <p>
+                The controller compared reflectance readings with a threshold and pulsed the motors to correct
+                the heading. Our team recorded runs on three courses in both directions, adjusting the setup
+                for the third course and obstacle tests. Sharp corners exposed a limitation of the long
+                distance between the sensors and the driven wheels.
+              </p>
+              <a class="sub-link" href="instrumentation.html"
+                >Read the reflectance test
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </section>
+            <section class="chapter" id="gallery">
+              <h2>Chassis and sensor holder</h2>
+              <div class="gallery count-3">
+                <figure class="gallery-item">
+                  <div class="photo-frame">
+                    <a
+                      class="enlarge"
+                      href="../assets/work/robot-chassis-cad.webp"
+                      aria-label="Enlarge image. Side view of the chassis model with the lower mounting surfaces visible."
+                      data-zoom
+                    >
+                      <img
+                        src="../assets/work/robot-chassis-cad.webp"
+                        width="920"
+                        height="459"
+                        loading="lazy"
+                        alt="Side view of the chassis model with the lower mounting surfaces visible."
+                      />
+
+                      <span class="zoom-mark"
+                        ><svg
+                          aria-hidden="true"
+                          class="icon icon-expand"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                      ></span>
+                    </a>
+                  </div>
+                  <figcaption>The chassis geometry sets the height of the sensor array.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <div class="photo-frame">
+                    <a
+                      class="enlarge"
+                      href="../assets/work/robot-sensor-holder.webp"
+                      aria-label="Enlarge image. Underside CAD view of the holder showing five rectangular sensor openings."
+                      data-zoom
+                    >
+                      <img
+                        src="../assets/work/robot-sensor-holder.webp"
+                        width="1508"
+                        height="1062"
+                        loading="lazy"
+                        alt="Underside CAD view of the holder showing five rectangular sensor openings."
+                      />
+
+                      <span class="zoom-mark"
+                        ><svg
+                          aria-hidden="true"
+                          class="icon icon-expand"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                      ></span>
+                    </a>
+                  </div>
+                  <figcaption>Five openings let the team try different sensor positions.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <div class="photo-frame">
+                    <a
+                      class="enlarge"
+                      href="../assets/work/robot-cover.webp"
+                      aria-label="Enlarge image. Assembled blue line-following robot with top cover, battery holder and yellow wheel."
+                      data-zoom
+                    >
+                      <img
+                        src="../assets/work/robot-cover.webp"
+                        width="1643"
+                        height="1232"
+                        loading="lazy"
+                        alt="Assembled blue line-following robot with top cover, battery holder and yellow wheel."
+                      />
+
+                      <span class="zoom-mark"
+                        ><svg
+                          aria-hidden="true"
+                          class="icon icon-expand"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg
+                      ></span>
+                    </a>
+                  </div>
+                  <figcaption>The assembled prototype with its top cover fitted.</figcaption>
+                </figure>
+              </div>
+            </section>
+            <section class="chapter" id="notes">
+              <h2>Technical notes</h2>
+              <details class="technical">
+                <summary>Sensor layout and chassis tests</summary>
+                <div class="evidence">
+                  <p>
+                    <strong>System.</strong> A 3D-printed racecar chassis carried an Arduino, reflectance
+                    sensors, an H-bridge motor driver and a differential drive. The team used threshold
+                    decisions and pulsed motor corrections. Our holder had five positions. We used three
+                    channels in the example code for courses one and two.
+                  </p>
+                  <div class="table">
+                    <table aria-label="Observed issue, Team response, What it teaches">
+                      <thead>
+                        <tr>
+                          <th scope="col">Observed issue</th>
+                          <th scope="col">Team response</th>
+                          <th scope="col">What it teaches</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td data-label="Observed issue">Printed holes did not reliably fit the sensors</td>
+                          <td data-label="Team response">
+                            Print one- and two-hole samples before committing to the entire holder.
+                          </td>
+                          <td data-label="What it teaches">
+                            A cheap fit test can answer a specific manufacturing question.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Observed issue">Sensor height varied across the track</td>
+                          <td data-label="Team response">
+                            Recess the front wheel and level the sensing plane.
+                          </td>
+                          <td data-label="What it teaches">
+                            Mounting geometry changes the signal used by the controller.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Observed issue">The wheel rubbed against the print</td>
+                          <td data-label="Team response">Sand the affected wheel wells.</td>
+                          <td data-label="What it teaches">
+                            Check free movement before interpreting steering behaviour.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Observed issue">A channel gave an unexpected reading</td>
+                          <td data-label="Team response">
+                            Test sensors individually and adjust the potentiometers.
+                          </td>
+                          <td data-label="What it teaches">
+                            Separate a channel fault from a steering-logic issue.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td data-label="Observed issue">Sharp turns were difficult</td>
+                          <td data-label="Team response">
+                            Examine sensor position relative to the driven wheels and course contrast.
+                          </td>
+                          <td data-label="What it teaches">
+                            The same threshold logic can behave differently when the geometry changes.
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>
+                    The team’s evaluation records three courses in both directions and tests with light and
+                    heavy obstacles. The setup changed for the third course and obstacle trials. There is no
+                    single fixed configuration or measured lap time claimed here.
+                  </p>
+                  <p>
+                    <strong>What I would test next.</strong> I would move the sensor bar closer to the driven
+                    axle in measured steps. With speed and threshold fixed, I could compare how often the
+                    robot loses the line and how far it travels before finding it again.
+                  </p>
+                </div>
+              </details>
+            </section>
+          </div>
+        </div>
+      </article>
+      <div class="study-end">
+        <a class="inline-link back" href="../index.html#more"
+          ><svg
+            aria-hidden="true"
+            class="icon icon-left"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M21 12H3m7 7-7-7 7-7" /></svg
+          >More projects</a
+        >
+        <a class="next" href="instrumentation.html"
+          ><span><small class="eyebrow">Next project</small>Instrumentation &amp; motor control</span
+          ><svg
+            aria-hidden="true"
+            class="icon icon-right"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+        ></a>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap footer-bar">
+        <small>© <span data-year>2026</span> Jeerun Wechapinan</small
+        ><a href="#top"
+          >Back to top
+          <svg
+            aria-hidden="true"
+            class="icon icon-up"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 21V4m7 7-7-7-7 7" /></svg
+        ></a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,377 +1,708 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jeerun Wechapinan | Mechatronics &amp; Engineering Portfolio</title>
+    <meta
+      name="description"
+      content="Engineering projects by Jeerun Wechapinan, a UBC Integrated Engineering student in Vancouver. Explore robotics, wearable hardware and embedded systems."
+    />
+    <meta name="author" content="Jeerun Wechapinan" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <link rel="canonical" href="https://jeerun.github.io/" />
+    <meta property="og:site_name" content="Jeerun Wechapinan" />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jeerun Wechapinan | Mechatronics &amp; Engineering Portfolio" />
+    <meta
+      property="og:description"
+      content="Engineering projects by Jeerun Wechapinan, a UBC Integrated Engineering student in Vancouver. Explore robotics, wearable hardware and embedded systems."
+    />
+    <meta property="og:url" content="https://jeerun.github.io/" />
+    <meta property="og:image" content="https://jeerun.github.io/assets/cover.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Jeerun Wechapinan, an Integrated Engineering student at UBC" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image:alt" content="Jeerun Wechapinan, an Integrated Engineering student at UBC" />
+    <link rel="icon" type="image/svg+xml" href="assets/mark.svg" />
+    <link rel="stylesheet" href="style.css" />
 
-  <title>Jeerun Wechapinan | Engineering Portfolio</title>
-  <meta name="description" content="Engineering portfolio for Jeerun Wechapinan, UBC Integrated Engineering student specializing in Mechatronics." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css" />
-</head>
-
-<body class="force-motion">
-  <div class="motion-orb motion-orb-a" aria-hidden="true"></div>
-  <div class="motion-orb motion-orb-b" aria-hidden="true"></div>
-  <div class="motion-orb motion-orb-c" aria-hidden="true"></div>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="noise"></div>
-
-  <header class="site-header">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Go to top">
-        <span class="brand-mark">JW</span>
-        <span>Jeerun Wechapinan</span>
-      </a>
-
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#work">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#process">Process</a>
-        <a href="#contact" class="pill-link">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="hero section">
-      <div class="hero-copy">
-        <div class="status-chip">
-          <span class="pulse"></span>
-          UBC Integrated Engineering · Mechatronics
-        </div>
-
-        <div class="ubc-badge" aria-label="Education badge">
-          <span class="ubc-wordmark">UBC</span>
-          <span>The University of British Columbia · Integrated Engineering</span>
-        </div>
-
-        <h1>
-          Designing, building, and documenting
-          <span class="gradient-text">practical engineering prototypes.</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          I’m an Integrated Engineering student at the University of British Columbia interested in
-          mechatronics, CAD, prototyping, fabrication, embedded systems, and engineering design communication.
-        </p>
-
-        <div class="hero-actions">
-          <a class="button primary" href="#work">Explore Projects</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/jeerun-wechapinan-6488b6326" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-
-        <div class="micro-stack" aria-label="Technical focus">
-          <span>Design</span>
-          <span>Prototype</span>
-          <span>Fabricate</span>
-          <span>Document</span>
-        </div>
-
-        <div class="quick-stats" aria-label="Portfolio highlights">
-          <div>
-            <strong>Design</strong>
-            <span>Modeling · planning</span>
-          </div>
-          <div>
-            <strong>Build</strong>
-            <span>3D print · laser cut</span>
-          </div>
-          <div>
-            <strong>Communicate</strong>
-            <span>Docs · posters · teamwork</span>
-          </div>
+    <script defer src="script.js"></script>
+  </head>
+  <body id="top" class="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" aria-label="Jeerun Wechapinan, home" href="#top"
+          ><svg viewBox="0 0 68 34" fill="none" aria-hidden="true" class="monogram">
+            <path
+              fill="currentColor"
+              d="M11.5 3H29l-6.2 18.8C20.6 28.2 16.1 31 9.4 31H0l2.5-7.4h7.6c2.9 0 4.2-1 5.2-3.9l3.1-9.5H9.1L11.5 3Z"
+            />
+            <path
+              fill="currentColor"
+              d="M31.8 3h7.9l-2.6 15.7 10-15.7h6.7l-2.4 15.7L61 3h7L50.9 30.8h-8l2.2-14.4-9.5 14.4h-8L31.8 3Z"
+            />
+            <path fill="#FF702E" d="M57.7 23.6h7.7L63 30.8h-7.7l2.4-7.2Z" /></svg
+        ></a>
+        <nav id="menu" aria-label="Main">
+          <a href="#top" aria-current="location">Home</a>
+          <a href="#work">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#about">About</a>
+        </nav>
+        <div class="nav-end">
+          <a class="contact-link" href="#contact"
+            >Get in touch
+            <svg
+              aria-hidden="true"
+              class="icon icon-out"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+          ></a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation"
+            aria-controls="menu"
+            aria-expanded="false"
+            hidden
+          >
+            <span></span><span></span>
+          </button>
         </div>
       </div>
-
-      <aside class="hero-visual" aria-label="Profile visual card">
-        <div class="orb orb-one"></div>
-        <div class="orb orb-two"></div>
-
-        <div class="profile-frame">
-          <div class="profile-topbar">
-            <span></span><span></span><span></span>
-          </div>
-          <img src="assets/profile.jpg" alt="Portrait of Jeerun Wechapinan" class="profile-photo" />
-          <div class="profile-overlay">
-            <p>Engineering Portfolio</p>
-            <h2>Design · Build · Document</h2>
-          </div>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="name">
+        <div class="stage">
+          <img
+            class="scene"
+            src="assets/profile.webp"
+            srcset="assets/profile-768.webp 768w, assets/profile.webp 1152w"
+            sizes="(max-width: 760px) 100vw, (max-width: 1160px) 75vw, (min-width: 1650px) 1120px, 68vw"
+            width="1152"
+            height="1536"
+            fetchpriority="high"
+            alt="Jeerun Wechapinan in front of a city skyline in winter."
+          />
         </div>
-
-        <div class="floating-card card-a">
-          <span class="mono">01</span>
-          <strong>Prototype-focused</strong>
-          <small>CAD, fabrication, testing</small>
-        </div>
-
-        <div class="floating-card card-b">
-          <span class="mono">02</span>
-          <strong>Team project experience</strong>
-          <small>Documentation & presentation</small>
-        </div>
-      </aside>
-    </section>
-
-    <section id="about" class="section about-section">
-      <div class="section-kicker">About</div>
-      <div class="section-layout">
-        <h2>Engineering student focused on hands-on product development.</h2>
-        <div class="body-copy">
-          <p>
-            I’m currently studying Integrated Engineering at UBC with a specialization in Mechatronics.
-            I enjoy the practical side of engineering: modeling parts, preparing components for fabrication,
-            assembling prototypes, documenting design decisions, and communicating project outcomes clearly.
-          </p>
-          <p>
-            My project experience includes CAD modeling, Arduino-based systems, 3D printing, laser cutting,
-            soldering, circuit assembly, prototype testing, project documentation, poster preparation, and
-            team-based engineering design.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="work" class="section work-section">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">Selected Projects</div>
-          <h2>Engineering projects</h2>
-        </div>
-        <p>
-          A focused portfolio of team-based design work, emphasizing CAD, fabrication,
-          prototyping, documentation, and engineering communication.
-        </p>
-      </div>
-
-      <div class="project-showcase case-study-showcase">
-        <article class="project-card case-study-card motion-item glow-card">
-          <div class="project-content">
-            <div class="project-meta">
-              <span>Summer 2025</span>
-              <span>10-person team</span>
-              <span>Engineering design project</span>
-            </div>
-
-            <h3>Electric Cycle Prototype</h3>
-
-            <p>
-              Worked with a 10-person team on an electric cycle prototype for a summer engineering design project.
-              The project brought together mechanical design, electrical components, fabrication, documentation,
-              and basic software support.
+        <div class="wrap hero-inner">
+          <div class="intro">
+            <p class="eyebrow"><span class="accent-line"></span>Mechatronics &amp; Robotics</p>
+            <h1 id="name">Jeerun<br />Wechapinan<span>.</span></h1>
+            <p class="intro-text">
+              I’m an Integrated Engineering student at UBC. I build prototypes that bring mechanical design,
+              electronics and software together.
             </p>
-
-            <div class="case-grid">
-              <div>
-                <span class="case-label">My main work</span>
-                <ul>
-                  <li>CAD modeling and prototype design support</li>
-                  <li>Preparing parts for 3D printing and laser cutting</li>
-                  <li>Supporting mechanical and electrical assembly</li>
-                  <li>Project documentation and presentation materials</li>
-                  <li>Small coding/debugging tasks when needed</li>
-                </ul>
+            <div class="hero-actions">
+              <a href="#work" class="button primary"
+                >View projects
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-down"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3v17m-7-7 7 7 7-7" /></svg
+              ></a>
+              <div class="social">
+                <a
+                  href="https://www.linkedin.com/in/jeerun-wechapinan-6488b6326/"
+                  aria-label="Jeerun on LinkedIn"
+                  title="LinkedIn"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon icon-ln"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      stroke="none"
+                      fill="currentColor"
+                      d="M3.9 2h16.2A1.9 1.9 0 0 1 22 3.9v16.2a1.9 1.9 0 0 1-1.9 1.9H3.9A1.9 1.9 0 0 1 2 20.1V3.9A1.9 1.9 0 0 1 3.9 2ZM6.6 5a1.72 1.72 0 1 0 0 3.44 1.72 1.72 0 0 0 0-3.44ZM5.1 9.7V19h3V9.7h-3Zm4.92 0V19h2.96v-4.6c0-1.25.25-2.48 1.84-2.48 1.56 0 1.6 1.46 1.6 2.56V19h2.96v-5c0-2.6-.56-4.54-3.53-4.54-1.39 0-2.39.8-2.8 1.54h-.04V9.7Z"
+                    /></svg></a
+                ><a href="https://github.com/jeerun" aria-label="Jeerun on GitHub" title="GitHub"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon icon-gh"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      stroke="none"
+                      fill="currentColor"
+                      d="M12 .95a11.3 11.3 0 0 0-3.57 22c.56.1.77-.25.77-.54v-2.1c-3.14.68-3.81-1.33-3.81-1.33-.52-1.3-1.26-1.65-1.26-1.65-1.03-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.73 2.64 1.23 3.29.94.1-.73.4-1.23.72-1.51-2.5-.28-5.14-1.25-5.14-5.59 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.99 0 0 .95-.3 3.1 1.16a10.9 10.9 0 0 1 5.65 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.56.23 2.71.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.35-2.64 5.31-5.15 5.59.4.35.76 1.04.76 2.1v3.08c0 .3.2.65.78.54A11.3 11.3 0 0 0 12 .95Z"
+                    /></svg
+                ></a>
               </div>
-
-              <div>
-                <span class="case-label">Tools & methods</span>
-                <ul>
-                  <li>CAD modeling</li>
-                  <li>3D printing</li>
-                  <li>Laser cutting</li>
-                  <li>Arduino-based support</li>
-                  <li>Team documentation workflow</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="project-tags">
-              <span>CAD</span>
-              <span>3D Printing</span>
-              <span>Laser Cutting</span>
-              <span>Arduino</span>
-              <span>Documentation</span>
             </div>
           </div>
-        </article>
-
-        <article class="project-card case-study-card motion-item glow-card">
-          <div class="project-content">
-            <div class="project-meta">
-              <span>Jan 2026 – Apr 2026</span>
-              <span>IGEN 230</span>
-              <span>UBC Design & Innovation Day</span>
-            </div>
-
-            <h3>Coora — AR Running Display Module</h3>
-
+        </div>
+        <div class="wrap hero-foot">
+          <div class="location">
+            <svg
+              aria-hidden="true"
+              class="icon icon-pin"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="10" r="2.9" />
+              <path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 0 1 16 0Z" />
+            </svg>
+            Vancouver, BC <span class="local-clock" hidden></span>
+          </div>
+          <a class="figure-link" href="#about"
+            >More about me
+            <svg
+              aria-hidden="true"
+              class="icon icon-down"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3v17m-7-7 7 7 7-7" /></svg
+          ></a>
+        </div>
+      </section>
+      <section class="projects wrap block" id="work" aria-labelledby="projects-title">
+        <div class="section-line">
+          <h2 id="projects-title"><span class="slash" aria-hidden="true"></span>Selected projects</h2>
+          <a class="inline-link" href="#more"
+            >More projects
+            <svg
+              aria-hidden="true"
+              class="icon icon-down"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3v17m-7-7 7 7 7-7" /></svg
+          ></a>
+        </div>
+        <div class="features">
+          <article class="feature loadwise">
+            <a href="projects/loadwise-rover.html" class="project-link">
+              <div class="feature-image">
+                <img
+                  src="assets/work/loadwise-carrier-960.webp"
+                  alt=""
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                />
+              </div>
+              <p class="eyebrow">Robotics · QNX 8.0</p>
+              <h3>
+                LoadWise Rover
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" />
+                </svg>
+              </h3>
+            </a>
             <p>
-              Worked on Coora, a team-based engineering design project for a clip-on running display module for glasses.
-              The project included prototyping, CAD, electronics integration, user testing, documentation,
-              and final presentation materials.
+              Five simulated vehicles share a factory floor. We tested what happens when their traffic
+              controller stops responding.
             </p>
-
-            <div class="case-grid">
-              <div>
-                <span class="case-label">My main work</span>
-                <ul>
-                  <li>CAD modeling support</li>
-                  <li>Design documentation and project write-ups</li>
-                  <li>Poster and presentation material preparation</li>
-                  <li>Engineering communication for the final showcase</li>
-                </ul>
+            <a class="sub-link" href="https://loadwiserover.com/"
+              >Open factory map
+              <svg
+                aria-hidden="true"
+                class="icon icon-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+            ></a>
+          </article>
+          <article class="feature ecg">
+            <a href="projects/ecg-replay-lab.html" class="project-link">
+              <div class="feature-image">
+                <img
+                  src="assets/work/ecg-simulation-small.webp"
+                  alt=""
+                  width="840"
+                  height="525"
+                  loading="lazy"
+                />
               </div>
-
-              <div>
-                <span class="case-label">Project context</span>
-                <ul>
-                  <li>Clip-on running display concept</li>
-                  <li>Glasses-mounted module</li>
-                  <li>Team-based prototype development</li>
-                  <li>Presented at UBC Design & Innovation Day</li>
-                </ul>
+              <p class="eyebrow">Embedded software · QNX 8.0</p>
+              <h3>
+                ECG Replay Lab
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" />
+                </svg>
+              </h3>
+            </a>
+            <p>
+              Seven synthetic signals share a timeline. A timing check catches an oxygen reading linked to the
+              wrong beat.
+            </p>
+            <a class="sub-link" href="https://ecg-replay-lab.pages.dev/"
+              >Open replay lab
+              <svg
+                aria-hidden="true"
+                class="icon icon-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+            ></a>
+          </article>
+          <article class="feature coora">
+            <a href="projects/coora.html" class="project-link">
+              <div class="feature-image">
+                <img src="assets/work/coora-glasses.webp" alt="" width="792" height="405" loading="lazy" />
               </div>
+              <p class="eyebrow">Wearables · Product design</p>
+              <h3>
+                Coora
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" />
+                </svg>
+              </h3>
+            </a>
+            <p>
+              A clip-on display puts pace and directions in a runner’s field of view. The toughest part was
+              keeping it there.
+            </p>
+            <a class="sub-link" href="projects/coora.html#gallery"
+              >See prototypes
+              <svg
+                aria-hidden="true"
+                class="icon icon-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+            ></a>
+          </article>
+        </div>
+        <div id="more" class="archive">
+          <h3>More projects <sup>06</sup></h3>
+          <ol start="4">
+            <li>
+              <a href="projects/electric-cycle.html">
+                <span class="number" aria-hidden="true">04</span>
+                <span class="archive-name">Electric Cycle</span>
+                <span class="archive-type">Electromechanical design</span>
+                <img
+                  class="thumb"
+                  src="assets/work/cycle-small.webp"
+                  loading="lazy"
+                  alt=""
+                  width="120"
+                  height="70" />
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="projects/birdcatch.html">
+                <span class="number" aria-hidden="true">05</span>
+                <span class="archive-name">BirdCatch</span>
+                <span class="archive-type">Shuttlecock handling</span>
+
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="projects/line-following-robot.html">
+                <span class="number" aria-hidden="true">06</span>
+                <span class="archive-name">Line-following robot</span>
+                <span class="archive-type">Robotics · Arduino</span>
+                <img
+                  class="thumb"
+                  src="assets/work/robot-wiring-small.webp"
+                  loading="lazy"
+                  alt=""
+                  width="120"
+                  height="70" />
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="projects/instrumentation.html">
+                <span class="number" aria-hidden="true">07</span>
+                <span class="archive-name">Instrumentation &amp; motor control</span>
+                <span class="archive-type">Electronics · Lab work</span>
+                <img
+                  class="thumb"
+                  src="assets/work/lab-reflectance-small.webp"
+                  loading="lazy"
+                  alt=""
+                  width="120"
+                  height="70" />
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="projects/technical-drawing.html">
+                <span class="number" aria-hidden="true">08</span>
+                <span class="archive-name">Technical drawing</span>
+                <span class="archive-type">Drafting · Perspective</span>
+                <img
+                  class="thumb"
+                  src="assets/work/drafting-city.webp"
+                  loading="lazy"
+                  alt=""
+                  width="120"
+                  height="70" />
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="projects/lunch-window.html">
+                <span class="number" aria-hidden="true">09</span>
+                <span class="archive-name">Lunch Window</span>
+                <span class="archive-type">Product concept · UX</span>
+                <img
+                  class="thumb"
+                  src="assets/work/lunch-window-small.webp"
+                  loading="lazy"
+                  alt=""
+                  width="120"
+                  height="70" />
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="experience" id="experience" aria-labelledby="experience-title">
+        <div class="wrap block split">
+          <h2 id="experience-title"><span class="slash" aria-hidden="true"></span>Experience</h2>
+          <div class="roles">
+            <article>
+              <p class="eyebrow">2026 · Vancouver, BC</p>
+              <h3>Airport automation hardware</h3>
+              <p class="role">Mechanical &amp; electrical hardware design</p>
+              <p>
+                I design mounting and retention hardware for self-service airport equipment. I use 3D scans
+                and SOLIDWORKS to model parts around existing components, print prototypes and check them in
+                the assembly.
+              </p>
+              <details class="role-details">
+                <summary><span>How I check the fit</span></summary>
+                <p>
+                  A technician needs room to insert a connector, route a cable and reach the screws. I check
+                  those steps on the physical prototype and revise the mounting points or cable path where
+                  needed.
+                </p>
+                <p>
+                  My electrical work includes wiring, circuit assembly, PCB integration and hardware
+                  troubleshooting with the engineering team.
+                </p>
+              </details>
+            </article>
+            <article>
+              <p class="eyebrow">Summer 2026</p>
+              <h3>Egis Transportation</h3>
+              <p class="role">Engineering intern · Railway systems</p>
+              <p>
+                I organized 1,606 technical notes across eight railway systems for the MRT Orange Line
+                project. I built a local search assistant that could trace an answer back to the source
+                document, section and revision.
+              </p>
+              <a class="sub-link" href="projects/egis-transportation.html"
+                >Read about the search assistant
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block" id="about" aria-labelledby="about-title">
+        <div class="split bio">
+          <h2 id="about-title"><span class="slash" aria-hidden="true"></span>About me</h2>
+          <div class="bio-text">
+            <p class="lead" id="process">
+              I like the point where a design leaves the screen and I can test it.
+            </p>
+            <p>
+              On a line-following robot, that meant moving a wheel so the sensors sat level. For a wearable
+              running display, it meant figuring out why a pair of glasses kept slipping.
+            </p>
+            <p>
+              My focus is mechatronics, with a particular interest in robotics, precision motion and product
+              development. I speak Thai and English.
+            </p>
+            <div class="education">
+              <p class="eyebrow">Education</p>
+              <h3>University of British Columbia</h3>
+              <p>
+                BASc in Integrated Engineering, Co-op<br />2024 – April 2029 (expected)<br />UBC Entrance
+                Award, 2024
+              </p>
             </div>
-
-            <div class="project-tags">
-              <span>CAD</span>
-              <span>Technical Documentation</span>
-              <span>Poster Preparation</span>
-              <span>Engineering Communication</span>
-            </div>
           </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="section skills-section">
-      <div class="section-kicker">Capabilities</div>
-      <h2>Technical toolkit</h2>
-
-      <div class="skills-board">
-        <div class="skill-panel motion-item">
-          <div class="skill-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24">
-              <path d="M4 18.5V6.8c0-.7.6-1.3 1.3-1.3h13.4c.7 0 1.3.6 1.3 1.3v11.7" />
-              <path d="M7 8.5h10M7 12h6M7 15.5h4" />
-              <path d="M4 18.5h16" />
-            </svg>
+        </div>
+        <div class="split tools" id="skills">
+          <h3>Technical skills</h3>
+          <div>
+            <details name="skill">
+              <summary>Mechanical design</summary>
+              <p>
+                SOLIDWORKS, Fusion 360, Autodesk Inventor, part and assembly modelling, technical drawings,
+                fit and clearance checks.
+              </p>
+            </details>
+            <details name="skill">
+              <summary>Prototyping &amp; fabrication</summary>
+              <p>
+                3D scanning, mesh-to-CAD reconstruction, FDM 3D printing, laser cutting, CNC machining and
+                lathe turning of steel parts.
+              </p>
+            </details>
+            <details name="skill">
+              <summary>Electronics</summary>
+              <p>
+                Circuit assembly and testing, soldering, wiring, PCB integration, sensor interfaces, Arduino
+                and ESP32.
+              </p>
+            </details>
+            <details name="skill">
+              <summary>Programming &amp; controls</summary>
+              <p>C, C++, Python, 8051 assembly, QNX 8.0, interprocess communication and Git.</p>
+            </details>
+            <details name="skill">
+              <summary>Simulation &amp; testing</summary>
+              <p>
+                Gazebo, NVIDIA Isaac Sim for replay visualization, fault injection and recorded-trace
+                comparison.
+              </p>
+            </details>
+            <details name="skill">
+              <summary>Engineering communication</summary>
+              <p>
+                System diagrams, design reports, technical posters, Inkscape, Obsidian and source-linked
+                document retrieval.
+              </p>
+            </details>
           </div>
-          <h3>Design & Modeling</h3>
-          <p>Fusion 360, SOLIDWORKS, CAD modeling, prototype planning, and design communication.</p>
         </div>
-
-        <div class="skill-panel motion-item">
-          <div class="skill-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24">
-              <path d="M7 8l5-3 5 3-5 3-5-3z" />
-              <path d="M7 8v6l5 3 5-3V8" />
-              <path d="M12 11v6" />
-              <path d="M5 19h14" />
-            </svg>
-          </div>
-          <h3>Fabrication & Prototyping</h3>
-          <p>3D printing, laser cutting, soldering, circuit assembly, manual fabrication, and testing support.</p>
-        </div>
-
-        <div class="skill-panel motion-item">
-          <div class="skill-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24">
-              <path d="M8 9l-3 3 3 3" />
-              <path d="M16 9l3 3-3 3" />
-              <path d="M13.5 6.5l-3 11" />
-            </svg>
-          </div>
-          <h3>Electronics & Programming</h3>
-          <p>C/C++, Python, Arduino IDE, Arduino-based project support, and basic debugging.</p>
-        </div>
-
-        <div class="skill-panel motion-item">
-          <div class="skill-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24">
-              <path d="M7 4.5h7l3 3v12H7z" />
-              <path d="M14 4.5v3h3" />
-              <path d="M9.5 11h5M9.5 14h5M9.5 17h3" />
-            </svg>
-          </div>
-          <h3>Documentation & Presentation</h3>
-          <p>Project reports, technical documentation, poster preparation, and clear engineering communication.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="process" class="section process-section compact-process">
-      <div class="process-intro">
-        <div>
-          <div class="section-kicker">Project Approach</div>
-          <h2>How I support engineering projects</h2>
-        </div>
-        <p>
-          A practical workflow I use in team-based design projects: understand the goal, plan the build,
-          support the prototype, and communicate the results clearly.
-        </p>
-      </div>
-
-      <div class="process-grid">
-        <article class="process-card reveal">
-          <span class="process-number">01</span>
-          <h3>Understand the goal</h3>
-          <p>Clarify the design problem, constraints, users, budget, and what the prototype needs to demonstrate.</p>
-        </article>
-
-        <article class="process-card reveal">
-          <span class="process-number">02</span>
-          <h3>Plan and model</h3>
-          <p>Create or support CAD models, prepare fabrication steps, and document design decisions as the project develops.</p>
-        </article>
-
-        <article class="process-card reveal">
-          <span class="process-number">03</span>
-          <h3>Build and test</h3>
-          <p>Support fabrication, assembly, mechanical/electrical integration, basic debugging, and iteration.</p>
-        </article>
-
-        <article class="process-card reveal">
-          <span class="process-number">04</span>
-          <h3>Present the outcome</h3>
-          <p>Prepare clear documentation, posters, and presentation materials so the design process is easy to understand.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-      <div class="contact-card">
-        <div>
-          <div class="section-kicker">Contact</div>
-          <h2>Let’s connect.</h2>
+      </section>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap block">
+          <h2 id="contact-title"><span class="slash" aria-hidden="true"></span>Get in touch</h2>
           <p>
-            Interested in mechatronics, CAD, prototyping, fabrication, product development,
-            and team-based engineering design.
+            I’m interested in hands-on roles in mechatronics, mechanical and electrical design, robotics and
+            hardware testing.
           </p>
+          <div class="email-row">
+            <a href="mailto:jeerun@gmail.com">jeerun@gmail.com</a
+            ><button
+              class="copy"
+              type="button"
+              aria-label="Copy email address"
+              title="Copy email address"
+              hidden
+            >
+              <svg
+                aria-hidden="true"
+                class="icon icon-copy"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="8.5" y="8.5" width="12.5" height="12.5" rx="2" />
+                <path d="M15.5 5.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8.5a2 2 0 0 0 2 2h.5" />
+              </svg></button
+            ><span class="copy-note" role="status"></span>
+          </div>
+          <div class="networks">
+            <a class="inline-link" href="https://www.linkedin.com/in/jeerun-wechapinan-6488b6326/"
+              >LinkedIn
+              <svg
+                aria-hidden="true"
+                class="icon icon-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+            ></a>
+            <a class="inline-link" href="https://github.com/jeerun"
+              >GitHub
+              <svg
+                aria-hidden="true"
+                class="icon icon-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+            ></a>
+          </div>
         </div>
-
-        <div class="contact-actions">
-          <a class="button primary" href="mailto:jeerun@gmail.com">Email Me</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/jeerun-wechapinan-6488b6326" target="_blank" rel="noopener">LinkedIn Profile</a>
-        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-bar">
+        <small>© <span data-year>2026</span> Jeerun Wechapinan</small
+        ><a href="#top"
+          >Back to top
+          <svg
+            aria-hidden="true"
+            class="icon icon-up"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 21V4m7 7-7-7-7 7" /></svg
+        ></a>
       </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>© <span id="year"></span> Jeerun Wechapinan. Engineering portfolio.</p>
-    <a href="#top">Back to top ↑</a>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    </footer>
+  </body>
 </html>

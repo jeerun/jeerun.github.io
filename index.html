@@ -30,10 +30,43 @@
     <link rel="icon" type="image/svg+xml" href="assets/mark.svg" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="orbit.css" />
+    <link rel="stylesheet" href="tests.css" />
     <script defer src="script.js"></script>
     <script defer src="orbit.js"></script>
+    <script defer src="tests.js"></script>
   </head>
   <body id="top" class="home">
+    <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+      <symbol id="try-play" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path
+          d="M10 7.8 16.5 12 10 16.2Z"
+          fill="currentColor"
+          stroke="currentColor"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="try-next" viewBox="0 0 24 24">
+        <path
+          d="M3 12h17m-6-6 6 6-6 6"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="try-out" viewBox="0 0 24 24">
+        <path
+          d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+    </svg>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap bar">
@@ -102,12 +135,12 @@
             <p class="eyebrow"><span class="accent-line"></span>Mechatronics &amp; Robotics</p>
             <h1 id="name">Jeerun<br />Wechapinan<span>.</span></h1>
             <p class="intro-text">
-              I’m an Integrated Engineering student at UBC. I build prototypes that bring mechanical design,
-              electronics and software together.
+              I study Integrated Engineering at UBC. I’ve helped build a 70&nbsp;g display for runners and a
+              fleet of five simulated robots.
             </p>
             <div class="hero-actions">
               <a href="#work" class="button primary"
-                >View projects
+                ><span><span class="view-word">View </span>projects</span>
                 <svg
                   aria-hidden="true"
                   class="icon icon-down"
@@ -120,6 +153,10 @@
                 >
                   <path d="M12 3v17m-7-7 7 7 7-7" /></svg
               ></a>
+              <a class="test-link" href="#tests" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#try-play" /></svg>
+                Try a demo
+              </a>
               <div class="social">
                 <a
                   href="https://www.linkedin.com/in/jeerun-wechapinan-6488b6326/"
@@ -258,23 +295,29 @@
               </h3>
             </a>
             <p>
-              Five simulated vehicles share a factory floor. We tested what happens when their traffic
-              controller stops responding.
+              We froze the traffic manager in a virtual machine. All five simulated vehicles stopped within
+              <strong>686&nbsp;ms</strong>.
             </p>
-            <a class="sub-link" href="https://loadwiserover.com/"
-              >Open factory map
-              <svg
-                aria-hidden="true"
-                class="icon icon-out"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
-            ></a>
+            <div class="feature-links">
+              <a class="test-link" href="#test-loadwise" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#try-play" /></svg>
+                Try the turn
+              </a>
+              <a class="sub-link" href="https://loadwiserover.com/"
+                >Open factory map
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </div>
           </article>
           <article class="feature ecg">
             <a href="projects/ecg-replay-lab.html" class="project-link">
@@ -305,23 +348,29 @@
               </h3>
             </a>
             <p>
-              Seven synthetic signals share a timeline. A timing check catches an oxygen reading linked to the
-              wrong beat.
+              I built a timing check that cut the number of invalid pairs reaching the display from
+              <strong>294 to zero</strong> in a synthetic replay.
             </p>
-            <a class="sub-link" href="https://ecg-replay-lab.pages.dev/"
-              >Open replay lab
-              <svg
-                aria-hidden="true"
-                class="icon icon-out"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
-            ></a>
+            <div class="feature-links">
+              <a class="test-link" href="#test-ecg" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#try-play" /></svg>
+                Test the signal
+              </a>
+              <a class="sub-link" href="https://ecg-replay-lab.pages.dev/"
+                >Open replay lab
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </div>
           </article>
           <article class="feature coora">
             <a href="projects/coora.html" class="project-link">
@@ -346,25 +395,213 @@
               </h3>
             </a>
             <p>
-              A clip-on display puts pace and directions in a runner’s field of view. The toughest part was
-              keeping it there.
+              Our clip-on running display weighed <strong>70&nbsp;g</strong>, five grams under the limit. So
+              why did the glasses still slip?
             </p>
-            <a class="sub-link" href="projects/coora.html#gallery"
-              >See prototypes
-              <svg
-                aria-hidden="true"
-                class="icon icon-out"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
-            ></a>
+            <div class="feature-links">
+              <a class="test-link" href="#test-coora" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#try-play" /></svg>
+                Explore optics
+              </a>
+              <a class="sub-link" href="projects/coora.html#gallery"
+                >See prototypes
+                <svg
+                  aria-hidden="true"
+                  class="icon icon-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5.5 18.5 18.5 5.5m-12.2 0h12.2v12.2" /></svg
+              ></a>
+            </div>
           </article>
         </div>
+        <section id="tests" class="tests" aria-labelledby="tests-title" hidden>
+          <div class="test-head">
+            <h3 id="tests-title">Put it to the test<span>.</span></h3>
+            <div role="tablist" aria-label="Interactive projects">
+              <button
+                id="test-loadwise"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="test-panel"
+              >
+                LoadWise Rover
+              </button>
+              <button
+                id="test-ecg"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="test-panel"
+                tabindex="-1"
+              >
+                ECG Replay Lab
+              </button>
+              <button
+                id="test-coora"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="test-panel"
+                tabindex="-1"
+              >
+                Coora
+              </button>
+            </div>
+          </div>
+          <div class="test-panel" id="test-panel" role="tabpanel" aria-labelledby="test-loadwise">
+            <div class="test-intro">
+              <p class="eyebrow"></p>
+              <h4><span></span><span>?</span></h4>
+              <p class="test-copy"></p>
+            </div>
+            <div class="test-visual" id="test-visual">
+              <div class="test-demo" data-demo="loadwise">
+                <div
+                  class="test-screen turn-screen"
+                  role="img"
+                  aria-label="Two recordings of a simulated carrier in the same turn."
+                >
+                  <img
+                    src="assets/work/loadwise-matched-turn.webp"
+                    loading="lazy"
+                    width="1920"
+                    height="1080"
+                    alt=""
+                  />
+                  <video
+                    width="1920"
+                    height="540"
+                    muted
+                    playsinline
+                    preload="none"
+                    aria-hidden="true"
+                    hidden
+                    src="assets/work/loadwise-turn.mp4"
+                  ></video>
+                  <span class="test-tag"></span>
+                </div>
+                <div class="turn-tools" hidden>
+                  <button type="button" class="turn-play" aria-label="Replay turn">
+                    <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor">
+                      <path d="M5 3 16 10 5 17Z" />
+                      <path d="M4 3h4v14H4zm8 0h4v14h-4z" />
+                    </svg>
+                    <span>Replay</span>
+                  </button>
+                  <input
+                    type="range"
+                    min="0"
+                    max="50"
+                    value="50"
+                    step="1"
+                    aria-label="Simulation time in the turn"
+                  />
+                  <span class="turn-rate" aria-hidden="true">0.5×</span>
+                  <span class="turn-time" aria-hidden="true">2.64 s</span>
+                </div>
+              </div>
+              <div class="test-demo" data-demo="ecg" hidden>
+                <div
+                  class="test-screen signal-screen"
+                  role="img"
+                  aria-label="Synthetic wrist sample alignment."
+                >
+                  <div class="signal-head">
+                    <strong>98<small>%</small></strong>
+                    <span>Synthetic SpO₂<br />7 / 7 packets valid</span>
+                  </div>
+                  <div class="signal-chart">
+                    <div class="signal-axis"><span>#490</span><span>#560</span></div>
+                    <div class="signal-track">
+                      <svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M0 30 100 0" vector-effect="non-scaling-stroke" stroke-dasharray="5 5" />
+                      </svg>
+                      <i></i><i></i> <span>Expected sample</span><span>Linked sample</span>
+                    </div>
+                    <div class="signal-axis"><span>5.880 s</span><span>6.720 s</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="test-demo" data-demo="coora" hidden>
+                <div class="test-screen optics-screen" role="img" aria-label="Coora display hardware.">
+                  <img loading="lazy" src="assets/work/coora-glasses.webp" width="792" height="405" alt="" />
+                  <img
+                    loading="lazy"
+                    src="assets/work/coora-prototype.webp"
+                    width="900"
+                    height="1600"
+                    alt=""
+                    hidden
+                  />
+                  <img
+                    loading="lazy"
+                    src="assets/work/coora-optics.webp"
+                    width="900"
+                    height="1600"
+                    alt=""
+                    hidden
+                  />
+                </div>
+                <div class="optics-tools" role="group" aria-label="Coora views">
+                  <button type="button" aria-pressed="true">CAD</button>
+                  <button type="button" aria-pressed="false">Prototype</button>
+                  <button type="button" aria-pressed="false">Bench test</button>
+                </div>
+              </div>
+              <dl class="test-metrics">
+                <div>
+                  <dt></dt>
+                  <dd></dd>
+                </div>
+                <div>
+                  <dt></dt>
+                  <dd></dd>
+                </div>
+                <div>
+                  <dt></dt>
+                  <dd></dd>
+                </div>
+              </dl>
+            </div>
+            <div class="test-actions">
+              <button type="button" class="button primary" aria-controls="test-visual">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M3 7h17l-4-4m5 14H4l4 4" />
+                </svg>
+                <span></span>
+              </button>
+              <button type="button" class="inline-link test-next">
+                Next test
+                <svg class="icon" aria-hidden="true"><use href="#try-next" /></svg>
+              </button>
+            </div>
+            <div class="test-credit">
+              <span class="eyebrow">My role</span>
+              <p></p>
+              <a class="sub-link" href="projects/loadwise-rover.html"
+                >Read the case study
+                <svg class="icon icon-out" aria-hidden="true"><use href="#try-out" /></svg>
+              </a>
+            </div>
+          </div>
+          <span class="test-status" role="status" aria-atomic="true"></span>
+        </section>
         <div id="more" class="archive">
           <h3>More projects <sup>04</sup></h3>
           <ol start="4">

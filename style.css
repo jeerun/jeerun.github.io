@@ -409,6 +409,7 @@ p {
 .intro-text {
   color: #c4c6c9;
   max-width: 26em;
+  text-wrap: pretty;
   font-size: clamp(1.05rem, 1.37vw, 1.35rem);
   line-height: 1.55;
   letter-spacing: -0.012em;

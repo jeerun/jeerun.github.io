@@ -371,6 +371,17 @@
 .chapter {
   overflow-wrap: anywhere;
 }
+.test-return {
+  min-height: 44px;
+  justify-content: flex-start;
+}
+.test-return span {
+  color: var(--orange);
+  font-size: 1.15em;
+}
+body:not(.enhanced) .test-return {
+  display: none;
+}
 .chapter + .chapter {
   margin-top: clamp(54px, 5.7vw, 90px);
 }

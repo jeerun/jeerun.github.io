@@ -331,19 +331,17 @@ if (scenes.length && Element.prototype.animate) {
         duration: plane ? 2400 : 2900,
         easing: plane ? "cubic-bezier(.22,.45,.42,1)" : "cubic-bezier(.2,.56,.25,1)",
       });
-      replay
-        .querySelector("svg")
-        .animate([{ transform: "rotate(-360deg)" }, { transform: "rotate(0)" }], {
-          duration: 450,
-          easing: "ease-out",
-        });
+      replay.querySelector("svg").animate([{ transform: "rotate(-360deg)" }, { transform: "rotate(0)" }], {
+        duration: 450,
+        easing: "ease-out",
+      });
     }
     replay.hidden = false;
     replay.addEventListener("click", play);
     if ("IntersectionObserver" in window && !preferStill.matches) {
       const observer = new IntersectionObserver(
         ([entry]) => {
-          if (!entry.isIntersecting) return;
+          if (entry.intersectionRatio < 0.35) return;
           observer.disconnect();
           vehicle
             .decode()
@@ -360,4 +358,24 @@ if (scenes.length && Element.prototype.animate) {
     }
     preferStill.addEventListener("change", () => motion?.cancel());
   }
+}
+
+// Follow the pointer only on devices with precise hover input.
+const canTilt = matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
+for (const preview of document.querySelectorAll(".feature-image")) {
+  const reset = () => preview.classList.remove("tracking");
+  preview.addEventListener("pointermove", (event) => {
+    if (!canTilt.matches || event.pointerType !== "mouse") return;
+    const rect = preview.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width;
+    const y = (event.clientY - rect.top) / rect.height;
+    preview.style.setProperty("--px", x * 100 + "%");
+    preview.style.setProperty("--py", y * 100 + "%");
+    preview.style.setProperty("--pitch", (0.5 - y) * 7 + "deg");
+    preview.style.setProperty("--yaw", (x - 0.5) * 8 + "deg");
+    preview.classList.add("tracking");
+  });
+  preview.addEventListener("pointerleave", reset);
+  preview.addEventListener("pointercancel", reset);
+  canTilt.addEventListener("change", reset);
 }

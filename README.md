@@ -6,12 +6,12 @@ I study Integrated Engineering at the University of British Columbia. This site 
 
 ## Selected work
 
-| Project                                        | What to look for                                                                    |
-| ---------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [LoadWise Rover](projects/loadwise-rover.html) | Explore the simulated carrier and compare two turns with the same raised load.      |
-| [ECG Replay Lab](projects/ecg-replay-lab.html) | Follow an 840 ms mismatch through synthetic signals and recorded QNX messages.      |
-| [Coora](projects/coora.html)                   | See how a running display evolved through seven revisions.                          |
-| [Electric Cycle](projects/electric-cycle.html) | Open the canopy and compare the updated CAD concept with our original team drawing. |
+| Project                                        | What to look for                                                                                                |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| [LoadWise Rover](projects/loadwise-rover.html) | Explore the simulated carrier and compare two turns with the same raised load.                                  |
+| [ECG Replay Lab](projects/ecg-replay-lab.html) | Follow an 840 ms mismatch through synthetic signals and recorded QNX messages.                                  |
+| [Coora](projects/coora.html)                   | See how a running display evolved through seven revisions.                                                      |
+| [Electric Cycle](projects/electric-cycle.html) | Rotate the rendered CAD concept, switch canopy positions and compare the design with our original team drawing. |
 
 ## Run locally
 
@@ -23,7 +23,12 @@ The pages use static HTML, CSS and JavaScript. No build or package installation 
 
 - Edit `index.html` for the introduction, project index, experience, education, skills and contact links. The individual case studies are in `projects/`.
 - Shared styles are in `style.css`. Project layouts, galleries and the image viewer use `project.css`. The mobile menu, canopy playback, image viewer and copy button are in `script.js`.
+- The 360° viewer on the home and Electric Cycle pages uses `orbit.js` and `orbit.css`. The two turntable clips load on demand. Each has 120 frames at 30 fps with the first view at 24 degrees and a 3-degree increment per frame.
 - Images, share previews, video and licensed web fonts are stored under `assets/`. Keep each project's social preview at 1200 × 630 pixels.
 - When adding a page, update the index, next-project links, canonical URL and `sitemap.xml`. Test navigation on a small screen and with the keyboard. Check that images and demo links still work with JavaScript disabled.
+
+## Credits
+
+The employer marks come from [ABOMIS](https://abomis.com/) and [Egis](https://www.egis-group.com/). The airport and railway illustrations are original artwork for this portfolio.
 
 DM Sans and IBM Plex Mono are bundled under the SIL Open Font License. See [DM Sans](assets/fonts/dm-sans-OFL.txt) and [IBM Plex Mono](assets/fonts/ibm-plex-mono-OFL.txt).

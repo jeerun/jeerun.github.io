@@ -417,8 +417,9 @@ p {
 .award-link {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  height: 42px;
+  flex-wrap: wrap;
+  gap: 2px 9px;
+  min-height: 42px;
   margin-top: 7px;
   font-size: clamp(0.855rem, 1.03vw, 1rem);
   font-weight: 550;
@@ -429,6 +430,13 @@ p {
   width: 1.45em;
   height: 1.45em;
   color: var(--orange);
+}
+.award-link strong,
+.award-record strong {
+  color: var(--orange);
+  font-weight: 650;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 .award-link span {
   border-left: 1px solid #ffffff42;
@@ -898,7 +906,13 @@ details[open] > summary::after {
   flex-shrink: 0;
 }
 .award-record h3 {
-  margin-block: 5px 0;
+  display: inline-block;
+  margin: 5px 12px 0 0;
+}
+.award-record strong {
+  display: inline-block;
+  font-size: 1.16rem;
+  letter-spacing: -0.015em;
 }
 .tools {
   margin-top: clamp(60px, 7vw, 110px);
@@ -1432,6 +1446,14 @@ footer {
   }
 }
 @media (max-width: 380px) {
+  .award-link {
+    column-gap: 6px;
+    font-size: 0.8125rem;
+  }
+  .award-link span {
+    padding-left: 7px;
+    margin-left: 0;
+  }
   .archive a {
     grid-template-columns: 1fr 66px 18px;
     gap: 5px 10px;
@@ -1462,11 +1484,15 @@ footer {
   }
   .intro h1,
   .intro-text,
+  .award-link,
   .hero-actions {
     animation: intro-rise 0.6s var(--ease) backwards;
   }
   .intro-text {
     animation-delay: 0.075s;
+  }
+  .award-link {
+    animation-delay: 0.11s;
   }
   .hero-actions {
     animation-delay: 0.14s;
@@ -1564,7 +1590,8 @@ footer {
     max-width: 100%;
   }
   .intro h1,
-  .intro-text {
+  .intro-text,
+  .award-link {
     font-size: 12pt;
     color: black;
   }

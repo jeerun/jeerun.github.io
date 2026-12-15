@@ -2,7 +2,7 @@
 
 [Engineering portfolio](https://jeerun.github.io/) · [Selected projects](https://jeerun.github.io/#work) · [Try a demo](https://jeerun.github.io/#tests) · [Experience](https://jeerun.github.io/#experience)
 
-I study Integrated Engineering at the University of British Columbia, where I received a [UBC Entrance Award in 2024](https://jeerun.github.io/#education). This site collects my work in mechatronics, robotics, electronics and software.
+I study Integrated Engineering at the University of British Columbia. In 2024, I received a [UBC Entrance Award of CAD 25,000](https://jeerun.github.io/#education). This site collects my work in mechatronics, robotics, electronics and software.
 
 ## Selected work
 
